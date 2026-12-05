@@ -102,3 +102,5 @@ edge  u12-w5.mp3
 edge  u12-s.mp3
 edge  u12-s-slow.mp3
 edge  u12-t.mp3
+edge  u2-s.mp3
+edge  u2-s-slow.mp3
