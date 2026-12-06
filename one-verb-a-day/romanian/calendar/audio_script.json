@@ -1,0 +1,59 @@
+{
+ "voice": "ro-RO-AlinaNeural",
+ "gtts_lang": "ro",
+ "items": [],
+ "qr": [
+  {
+   "file": "m1.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/romanian/calendar/1.html"
+  },
+  {
+   "file": "m2.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/romanian/calendar/2.html"
+  },
+  {
+   "file": "m3.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/romanian/calendar/3.html"
+  },
+  {
+   "file": "m4.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/romanian/calendar/4.html"
+  },
+  {
+   "file": "m5.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/romanian/calendar/5.html"
+  },
+  {
+   "file": "m6.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/romanian/calendar/6.html"
+  },
+  {
+   "file": "m7.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/romanian/calendar/7.html"
+  },
+  {
+   "file": "m8.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/romanian/calendar/8.html"
+  },
+  {
+   "file": "m9.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/romanian/calendar/9.html"
+  },
+  {
+   "file": "m10.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/romanian/calendar/10.html"
+  },
+  {
+   "file": "m11.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/romanian/calendar/11.html"
+  },
+  {
+   "file": "m12.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/romanian/calendar/12.html"
+  },
+  {
+   "file": "hub.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/romanian/calendar/index.html"
+  }
+ ]
+}
