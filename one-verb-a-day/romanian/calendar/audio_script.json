@@ -1,7 +1,2408 @@
 {
  "voice": "ro-RO-AlinaNeural",
  "gtts_lang": "ro",
- "items": [],
+ "items": [
+  {
+   "file": "v1.mp3",
+   "text": "a fi. sunt. am fost. voi fi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v2.mp3",
+   "text": "a avea. am. am avut. voi avea.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v3.mp3",
+   "text": "a merge. merg. am mers. voi merge.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v4.mp3",
+   "text": "a veni. vin. am venit. voi veni.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v5.mp3",
+   "text": "a face. fac. am făcut. voi face.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v6.mp3",
+   "text": "a mânca. mănânc. am mâncat. voi mânca.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v7.mp3",
+   "text": "a bea. beau. am băut. voi bea.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v8.mp3",
+   "text": "a dormi. dorm. am dormit. voi dormi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v9.mp3",
+   "text": "a se trezi. mă trezesc. m-am trezit. mă voi trezi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v10.mp3",
+   "text": "a lucra. lucrez. am lucrat. voi lucra.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v11.mp3",
+   "text": "a cumpăra. cumpăr. am cumpărat. voi cumpăra.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v12.mp3",
+   "text": "a găti. gătesc. am gătit. voi găti.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v13.mp3",
+   "text": "a curăța. curăț. am curățat. voi curăța.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v14.mp3",
+   "text": "a citi. citesc. am citit. voi citi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v15.mp3",
+   "text": "a scrie. scriu. am scris. voi scrie.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v16.mp3",
+   "text": "a vedea. văd. am văzut. voi vedea.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v17.mp3",
+   "text": "a auzi. aud. am auzit. voi auzi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v18.mp3",
+   "text": "a vorbi. vorbesc. am vorbit. voi vorbi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v19.mp3",
+   "text": "a asculta. ascult. am ascultat. voi asculta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v20.mp3",
+   "text": "a da. dau. am dat. voi da.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v21.mp3",
+   "text": "a lua. iau. am luat. voi lua.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v22.mp3",
+   "text": "a ști. știu. am știut. voi ști.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v23.mp3",
+   "text": "a putea. pot. am putut. voi putea.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v24.mp3",
+   "text": "a vrea. vreau. am vrut. voi vrea.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v25.mp3",
+   "text": "a trebui. trebuie să…. a trebuit să…. va trebui să….",
+   "rate": "-10%"
+  },
+  {
+   "file": "v26.mp3",
+   "text": "a plăcea. îmi place. mi-a plăcut. îmi va plăcea.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v27.mp3",
+   "text": "a iubi. iubesc. am iubit. voi iubi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v28.mp3",
+   "text": "a se spăla. mă spăl. m-am spălat. mă voi spăla.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v29.mp3",
+   "text": "a pleca. plec. am plecat. voi pleca.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v30.mp3",
+   "text": "a rămâne. rămân. am rămas. voi rămâne.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v31.mp3",
+   "text": "a ajunge. ajung. am ajuns. voi ajunge.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v32.mp3",
+   "text": "a călători. călătoresc. am călătorit. voi călători.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v33.mp3",
+   "text": "a conduce. conduc. am condus. voi conduce.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v34.mp3",
+   "text": "a alerga. alerg. am alergat. voi alerga.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v35.mp3",
+   "text": "a înota. înot. am înotat. voi înota.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v36.mp3",
+   "text": "a zbura. zbor. am zburat. voi zbura.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v37.mp3",
+   "text": "a dansa. dansez. am dansat. voi dansa.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v38.mp3",
+   "text": "a cânta. cânt. am cântat. voi cânta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v39.mp3",
+   "text": "a juca. joc. am jucat. voi juca.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v40.mp3",
+   "text": "a desena. desenez. am desenat. voi desena.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v41.mp3",
+   "text": "a fotografia. fotografiez. am fotografiat. voi fotografia.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v42.mp3",
+   "text": "a suna. sun. am sunat. voi suna.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v43.mp3",
+   "text": "a trimite. trimit. am trimis. voi trimite.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v44.mp3",
+   "text": "a primi. primesc. am primit. voi primi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v45.mp3",
+   "text": "a invita. invit. am invitat. voi invita.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v46.mp3",
+   "text": "a ajuta. ajut. am ajutat. voi ajuta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v47.mp3",
+   "text": "a mulțumi. mulțumesc. am mulțumit. voi mulțumi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v48.mp3",
+   "text": "a cere. cer. am cerut. voi cere.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v49.mp3",
+   "text": "a răspunde. răspund. am răspuns. voi răspunde.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v50.mp3",
+   "text": "a explica. explic. am explicat. voi explica.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v51.mp3",
+   "text": "a înțelege. înțeleg. am înțeles. voi înțelege.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v52.mp3",
+   "text": "a crede. cred. am crezut. voi crede.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v53.mp3",
+   "text": "a spune. spun. am spus. voi spune.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v54.mp3",
+   "text": "a întâlni. întâlnesc. am întâlnit. voi întâlni.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v55.mp3",
+   "text": "a saluta. salut. am salutat. voi saluta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v56.mp3",
+   "text": "a îmbrățișa. îmbrățișez. am îmbrățișat. voi îmbrățișa.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v57.mp3",
+   "text": "a săruta. sărut. am sărutat. voi săruta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v58.mp3",
+   "text": "a râde. râd. am râs. voi râde.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v59.mp3",
+   "text": "a plânge. plâng. am plâns. voi plânge.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v60.mp3",
+   "text": "a zâmbi. zâmbesc. am zâmbit. voi zâmbi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v61.mp3",
+   "text": "a gândi. gândesc. am gândit. voi gândi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v62.mp3",
+   "text": "a simți. simt. am simțit. voi simți.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v63.mp3",
+   "text": "a visa. visez. am visat. voi visa.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v64.mp3",
+   "text": "a uita. uit. am uitat. voi uita.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v65.mp3",
+   "text": "a-și aminti. îmi amintesc. mi-am amintit. îmi voi aminti.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v66.mp3",
+   "text": "a spera. sper. am sperat. voi spera.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v67.mp3",
+   "text": "a dori. doresc. am dorit. voi dori.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v68.mp3",
+   "text": "a urî. urăsc. am urât. voi urî.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v69.mp3",
+   "text": "a suferi. sufăr. am suferit. voi suferi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v70.mp3",
+   "text": "a se bucura. mă bucur. m-am bucurat. mă voi bucura.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v71.mp3",
+   "text": "a se teme. mă tem. m-am temut. mă voi teme.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v72.mp3",
+   "text": "a se supăra. mă supăr. m-am supărat. mă voi supăra.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v73.mp3",
+   "text": "a se relaxa. mă relaxez. m-am relaxat. mă voi relaxa.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v74.mp3",
+   "text": "a se plictisi. mă plictisesc. m-am plictisit. mă voi plictisi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v75.mp3",
+   "text": "a se mira. mă mir. m-am mirat. mă voi mira.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v76.mp3",
+   "text": "a admira. admir. am admirat. voi admira.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v77.mp3",
+   "text": "a aprecia. apreciez. am apreciat. voi aprecia.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v78.mp3",
+   "text": "a respecta. respect. am respectat. voi respecta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v79.mp3",
+   "text": "a ignora. ignor. am ignorat. voi ignora.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v80.mp3",
+   "text": "a prefera. prefer. am preferat. voi prefera.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v81.mp3",
+   "text": "a accepta. accept. am acceptat. voi accepta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v82.mp3",
+   "text": "a refuza. refuz. am refuzat. voi refuza.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v83.mp3",
+   "text": "a regreta. regret. am regretat. voi regreta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v84.mp3",
+   "text": "a se îndoi. mă îndoiesc. m-am îndoit. mă voi îndoi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v85.mp3",
+   "text": "a compara. compar. am comparat. voi compara.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v86.mp3",
+   "text": "a judeca. judec. am judecat. voi judeca.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v87.mp3",
+   "text": "a decide. decid. am decis. voi decide.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v88.mp3",
+   "text": "a alege. aleg. am ales. voi alege.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v89.mp3",
+   "text": "a se concentra. mă concentrez. m-am concentrat. mă voi concentra.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v90.mp3",
+   "text": "a medita. meditez. am meditat. voi medita.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v91.mp3",
+   "text": "a locui. locuiesc. am locuit. voi locui.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v92.mp3",
+   "text": "a se muta. mă mut. m-am mutat. mă voi muta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v93.mp3",
+   "text": "a deschide. deschid. am deschis. voi deschide.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v94.mp3",
+   "text": "a închide. închid. am închis. voi închide.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v95.mp3",
+   "text": "a aprinde. aprind. am aprins. voi aprinde.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v96.mp3",
+   "text": "a stinge. sting. am stins. voi stinge.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v97.mp3",
+   "text": "a spăla. spăl. am spălat. voi spăla.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v98.mp3",
+   "text": "a călca. calc. am călcat. voi călca.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v99.mp3",
+   "text": "a coase. cos. am cusut. voi coase.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v100.mp3",
+   "text": "a repara. repar. am reparat. voi repara.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v101.mp3",
+   "text": "a pune. pun. am pus. voi pune.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v102.mp3",
+   "text": "a sta. stau. am stat. voi sta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v103.mp3",
+   "text": "a se uita. mă uit. m-am uitat. mă voi uita.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v104.mp3",
+   "text": "a privi. privesc. am privit. voi privi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v105.mp3",
+   "text": "a căuta. caut. am căutat. voi căuta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v106.mp3",
+   "text": "a găsi. găsesc. am găsit. voi găsi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v107.mp3",
+   "text": "a pierde. pierd. am pierdut. voi pierde.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v108.mp3",
+   "text": "a câștiga. câștig. am câștigat. voi câștiga.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v109.mp3",
+   "text": "a plăti. plătesc. am plătit. voi plăti.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v110.mp3",
+   "text": "a vinde. vând. am vândut. voi vinde.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v111.mp3",
+   "text": "a împrumuta. împrumut. am împrumutat. voi împrumuta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v112.mp3",
+   "text": "a deveni. devin. am devenit. voi deveni.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v113.mp3",
+   "text": "a începe. încep. am început. voi începe.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v114.mp3",
+   "text": "a termina. termin. am terminat. voi termina.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v115.mp3",
+   "text": "a continua. continui. am continuat. voi continua.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v116.mp3",
+   "text": "a opri. opresc. am oprit. voi opri.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v117.mp3",
+   "text": "a aștepta. aștept. am așteptat. voi aștepta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v118.mp3",
+   "text": "a încerca. încerc. am încercat. voi încerca.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v119.mp3",
+   "text": "a reuși. reușesc. am reușit. voi reuși.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v120.mp3",
+   "text": "a învăța. învăț. am învățat. voi învăța.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v121.mp3",
+   "text": "a preda. predau. am predat. voi preda.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v122.mp3",
+   "text": "a studia. studiez. am studiat. voi studia.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v123.mp3",
+   "text": "a repeta. repet. am repetat. voi repeta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v124.mp3",
+   "text": "a traduce. traduc. am tradus. voi traduce.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v125.mp3",
+   "text": "a număra. număr. am numărat. voi număra.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v126.mp3",
+   "text": "a arăta. arăt. am arătat. voi arăta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v127.mp3",
+   "text": "a duce. duc. am dus. voi duce.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v128.mp3",
+   "text": "a aduce. aduc. am adus. voi aduce.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v129.mp3",
+   "text": "a purta. port. am purtat. voi purta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v130.mp3",
+   "text": "a se îmbrăca. mă îmbrac. m-am îmbrăcat. mă voi îmbrăca.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v131.mp3",
+   "text": "a ține. țin. am ținut. voi ține.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v132.mp3",
+   "text": "a lăsa. las. am lăsat. voi lăsa.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v133.mp3",
+   "text": "a trece. trec. am trecut. voi trece.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v134.mp3",
+   "text": "a intra. intru. am intrat. voi intra.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v135.mp3",
+   "text": "a ieși. ies. am ieșit. voi ieși.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v136.mp3",
+   "text": "a urca. urc. am urcat. voi urca.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v137.mp3",
+   "text": "a coborî. cobor. am coborât. voi coborî.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v138.mp3",
+   "text": "a cădea. cad. am căzut. voi cădea.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v139.mp3",
+   "text": "a sări. sar. am sărit. voi sări.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v140.mp3",
+   "text": "a se plimba. mă plimb. m-am plimbat. mă voi plimba.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v141.mp3",
+   "text": "a se odihni. mă odihnesc. m-am odihnit. mă voi odihni.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v142.mp3",
+   "text": "a se așeza. mă așez. m-am așezat. mă voi așeza.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v143.mp3",
+   "text": "a sosi. sosesc. am sosit. voi sosi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v144.mp3",
+   "text": "a se întoarce. mă întorc. m-am întors. mă voi întoarce.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v145.mp3",
+   "text": "a trăi. trăiesc. am trăit. voi trăi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v146.mp3",
+   "text": "a crește. cresc. am crescut. voi crește.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v147.mp3",
+   "text": "a schimba. schimb. am schimbat. voi schimba.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v148.mp3",
+   "text": "a folosi. folosesc. am folosit. voi folosi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v149.mp3",
+   "text": "a construi. construiesc. am construit. voi construi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v150.mp3",
+   "text": "a strica. stric. am stricat. voi strica.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v151.mp3",
+   "text": "a tăia. tai. am tăiat. voi tăia.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v152.mp3",
+   "text": "a umple. umplu. am umplut. voi umple.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v153.mp3",
+   "text": "a pregăti. pregătesc. am pregătit. voi pregăti.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v154.mp3",
+   "text": "a organiza. organizez. am organizat. voi organiza.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v155.mp3",
+   "text": "a planifica. planific. am planificat. voi planifica.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v156.mp3",
+   "text": "a gusta. gust. am gustat. voi gusta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v157.mp3",
+   "text": "a mirosi. miros. am mirosit. voi mirosi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v158.mp3",
+   "text": "a atinge. ating. am atins. voi atinge.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v159.mp3",
+   "text": "a se îmbolnăvi. mă îmbolnăvesc. m-am îmbolnăvit. mă voi îmbolnăvi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v160.mp3",
+   "text": "a întreba. întreb. am întrebat. voi întreba.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v161.mp3",
+   "text": "a povesti. povestesc. am povestit. voi povesti.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v162.mp3",
+   "text": "a discuta. discut. am discutat. voi discuta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v163.mp3",
+   "text": "a striga. strig. am strigat. voi striga.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v164.mp3",
+   "text": "a tăcea. tac. am tăcut. voi tăcea.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v165.mp3",
+   "text": "a picta. pictez. am pictat. voi picta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v166.mp3",
+   "text": "a descărca. descarc. am descărcat. voi descărca.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v167.mp3",
+   "text": "a încărca. încarc. am încărcat. voi încărca.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v168.mp3",
+   "text": "a salva. salvez. am salvat. voi salva.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v169.mp3",
+   "text": "a șterge. șterg. am șters. voi șterge.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v170.mp3",
+   "text": "a verifica. verific. am verificat. voi verifica.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v171.mp3",
+   "text": "a semna. semnez. am semnat. voi semna.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v172.mp3",
+   "text": "a completa. completez. am completat. voi completa.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v173.mp3",
+   "text": "a rezerva. rezerv. am rezervat. voi rezerva.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v174.mp3",
+   "text": "a anula. anulez. am anulat. voi anula.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v175.mp3",
+   "text": "a comanda. comand. am comandat. voi comanda.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v176.mp3",
+   "text": "a închiria. închiriez. am închiriat. voi închiria.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v177.mp3",
+   "text": "a economisi. economisesc. am economisit. voi economisi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v178.mp3",
+   "text": "a cheltui. cheltuiesc. am cheltuit. voi cheltui.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v179.mp3",
+   "text": "a angaja. angajez. am angajat. voi angaja.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v180.mp3",
+   "text": "a parca. parchez. am parcat. voi parca.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v181.mp3",
+   "text": "a porni. pornesc. am pornit. voi porni.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v182.mp3",
+   "text": "a se grăbi. mă grăbesc. m-am grăbit. mă voi grăbi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v183.mp3",
+   "text": "a întârzia. întârzii. am întârziat. voi întârzia.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v184.mp3",
+   "text": "a prinde. prind. am prins. voi prinde.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v185.mp3",
+   "text": "a arunca. arunc. am aruncat. voi arunca.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v186.mp3",
+   "text": "a ridica. ridic. am ridicat. voi ridica.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v187.mp3",
+   "text": "a împinge. împing. am împins. voi împinge.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v188.mp3",
+   "text": "a trage. trag. am tras. voi trage.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v189.mp3",
+   "text": "a bate. bat. am bătut. voi bate.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v190.mp3",
+   "text": "a recunoaște. recunosc. am recunoscut. voi recunoaște.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v191.mp3",
+   "text": "a minți. mint. am mințit. voi minți.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v192.mp3",
+   "text": "a promite. promit. am promis. voi promite.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v193.mp3",
+   "text": "a ierta. iert. am iertat. voi ierta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v194.mp3",
+   "text": "a se scuza. mă scuz. m-am scuzat. mă voi scuza.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v195.mp3",
+   "text": "a convinge. conving. am convins. voi convinge.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v196.mp3",
+   "text": "a recomanda. recomand. am recomandat. voi recomanda.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v197.mp3",
+   "text": "a permite. permit. am permis. voi permite.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v198.mp3",
+   "text": "a interzice. interzic. am interzis. voi interzice.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v199.mp3",
+   "text": "a proteja. protejez. am protejat. voi proteja.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v200.mp3",
+   "text": "a îngriji. îngrijesc. am îngrijit. voi îngriji.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v201.mp3",
+   "text": "a hrăni. hrănesc. am hrănit. voi hrăni.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v202.mp3",
+   "text": "a lăuda. laud. am lăudat. voi lăuda.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v203.mp3",
+   "text": "a critica. critic. am criticat. voi critica.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v204.mp3",
+   "text": "a se certa. mă cert. m-am certat. mă voi certa.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v205.mp3",
+   "text": "a se împăca. mă împac. m-am împăcat. mă voi împăca.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v206.mp3",
+   "text": "a se căsători. mă căsătoresc. m-am căsătorit. mă voi căsători.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v207.mp3",
+   "text": "a se îndrăgosti. mă îndrăgostesc. m-am îndrăgostit. mă voi îndrăgosti.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v208.mp3",
+   "text": "a se distra. mă distrez. m-am distrat. mă voi distra.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v209.mp3",
+   "text": "a sărbători. sărbătoresc. am sărbătorit. voi sărbători.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v210.mp3",
+   "text": "a oferi. ofer. am oferit. voi oferi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v211.mp3",
+   "text": "a împărți. împart. am împărțit. voi împărți.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v212.mp3",
+   "text": "a aduna. adun. am adunat. voi aduna.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v213.mp3",
+   "text": "a schia. schiez. am schiat. voi schia.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v214.mp3",
+   "text": "a se antrena. mă antrenez. m-am antrenat. mă voi antrena.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v215.mp3",
+   "text": "a urmări. urmăresc. am urmărit. voi urmări.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v216.mp3",
+   "text": "a observa. observ. am observat. voi observa.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v217.mp3",
+   "text": "a descoperi. descopăr. am descoperit. voi descoperi.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v218.mp3",
+   "text": "a inventa. inventez. am inventat. voi inventa.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v219.mp3",
+   "text": "a crea. creez. am creat. voi crea.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v220.mp3",
+   "text": "a-și imagina. îmi imaginez. mi-am imaginat. îmi voi imagina.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v221.mp3",
+   "text": "a ghici. ghicesc. am ghicit. voi ghici.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v222.mp3",
+   "text": "a conta. contez. am contat. voi conta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v223.mp3",
+   "text": "a merita. merit. am meritat. voi merita.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v224.mp3",
+   "text": "a depinde. depind. am depins. voi depinde.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v225.mp3",
+   "text": "a exista. exist. am existat. voi exista.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v226.mp3",
+   "text": "a se întâmpla. se întâmplă. s-a întâmplat. se va întâmpla.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v227.mp3",
+   "text": "a apărea. apar. am apărut. voi apărea.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v228.mp3",
+   "text": "a dispărea. dispar. am dispărut. voi dispărea.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v229.mp3",
+   "text": "a se obișnui. mă obișnuiesc. m-am obișnuit. mă voi obișnui.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v230.mp3",
+   "text": "a se culca. mă culc. m-am culcat. mă voi culca.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v231.mp3",
+   "text": "a se pieptăna. mă pieptăn. m-am pieptănat. mă voi pieptăna.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v232.mp3",
+   "text": "a mătura. mătur. am măturat. voi mătura.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v233.mp3",
+   "text": "a uda. ud. am udat. voi uda.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v234.mp3",
+   "text": "a planta. plantez. am plantat. voi planta.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v235.mp3",
+   "text": "a fierbe. fierb. am fiert. voi fierbe.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v236.mp3",
+   "text": "a prăji. prăjesc. am prăjit. voi prăji.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v237.mp3",
+   "text": "a coace. coc. am copt. voi coace.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v238.mp3",
+   "text": "a amesteca. amestec. am amestecat. voi amesteca.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v239.mp3",
+   "text": "a turna. torn. am turnat. voi turna.",
+   "rate": "-10%"
+  },
+  {
+   "file": "v240.mp3",
+   "text": "a vizita. vizitez. am vizitat. voi vizita.",
+   "rate": "-10%"
+  },
+  {
+   "file": "w1-1.mp3",
+   "text": "Eu sunt acasă.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w2-1.mp3",
+   "text": "Am o pisică.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w2-2.mp3",
+   "text": "Mâine merg la piață.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w2-3.mp3",
+   "text": "Vii la mine diseară?",
+   "rate": "-25%"
+  },
+  {
+   "file": "w2-4.mp3",
+   "text": "Ce faci azi?",
+   "rate": "-25%"
+  },
+  {
+   "file": "w2-5.mp3",
+   "text": "Ieri am mâncat pizza.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w3-1.mp3",
+   "text": "Nu beau cafea seara.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w3-2.mp3",
+   "text": "Am dormit opt ore.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w3-3.mp3",
+   "text": "Mă trezesc la șapte.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w3-4.mp3",
+   "text": "Lucrez de acasă.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w3-5.mp3",
+   "text": "Am cumpărat pâine.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w4-1.mp3",
+   "text": "Diseară voi găti supă.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w4-2.mp3",
+   "text": "Curăț bucătăria.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w4-3.mp3",
+   "text": "Citesc o carte bună.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w4-4.mp3",
+   "text": "Scriu un mesaj.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w4-5.mp3",
+   "text": "Te văd mâine!",
+   "rate": "-25%"
+  },
+  {
+   "file": "w5-1.mp3",
+   "text": "Nu aud nimic.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w5-2.mp3",
+   "text": "Vorbești română?",
+   "rate": "-25%"
+  },
+  {
+   "file": "w5-3.mp3",
+   "text": "Ascult muzică.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w5-4.mp3",
+   "text": "Îți dau cartea.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w6-1.mp3",
+   "text": "Iau autobuzul.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w6-2.mp3",
+   "text": "Nu știu unde este.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w6-3.mp3",
+   "text": "Pot să te ajut?",
+   "rate": "-25%"
+  },
+  {
+   "file": "w6-4.mp3",
+   "text": "Vreau o cafea.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w6-5.mp3",
+   "text": "Trebuie să plec acum.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w7-1.mp3",
+   "text": "Îmi place muzica.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w7-2.mp3",
+   "text": "Te iubesc.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w7-3.mp3",
+   "text": "Mă spăl pe mâini.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w7-4.mp3",
+   "text": "Trenul pleacă la opt.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w7-5.mp3",
+   "text": "Rămân acasă azi.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w8-1.mp3",
+   "text": "Am ajuns la birou.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w8-2.mp3",
+   "text": "Vreau să călătoresc mult.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w8-3.mp3",
+   "text": "Conduc încet.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w8-4.mp3",
+   "text": "Alerg în parc.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w8-5.mp3",
+   "text": "Înotăm în mare.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w9-1.mp3",
+   "text": "Avionul zboară la Paris.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w9-2.mp3",
+   "text": "Dansăm toată noaptea.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w9-3.mp3",
+   "text": "Ea cântă frumos.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w9-4.mp3",
+   "text": "Copiii joacă fotbal.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w9-5.mp3",
+   "text": "Desenez o casă.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w10-1.mp3",
+   "text": "Fotografiez marea.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w10-2.mp3",
+   "text": "Te sun mai târziu.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w10-3.mp3",
+   "text": "Am trimis un e-mail.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w10-4.mp3",
+   "text": "Am primit un cadou.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w10-5.mp3",
+   "text": "Te invit la cină.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w11-1.mp3",
+   "text": "Mă ajuți, te rog?",
+   "rate": "-25%"
+  },
+  {
+   "file": "w11-2.mp3",
+   "text": "Îți mulțumesc mult!",
+   "rate": "-25%"
+  },
+  {
+   "file": "w11-3.mp3",
+   "text": "Cer nota de plată.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w11-4.mp3",
+   "text": "Nu răspunde la telefon.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w11-5.mp3",
+   "text": "Îmi explici, te rog?",
+   "rate": "-25%"
+  },
+  {
+   "file": "w12-1.mp3",
+   "text": "Nu înțeleg întrebarea.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w12-2.mp3",
+   "text": "Cred că ai dreptate.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w12-3.mp3",
+   "text": "Spune-mi adevărul.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w12-4.mp3",
+   "text": "Am întâlnit un prieten.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w12-5.mp3",
+   "text": "Salut vecinii.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w13-1.mp3",
+   "text": "O îmbrățișez pe mama.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w13-2.mp3",
+   "text": "El o sărută.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w13-3.mp3",
+   "text": "Râdem mult împreună.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w13-4.mp3",
+   "text": "Copilul plânge.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w13-5.mp3",
+   "text": "Zâmbește la poză!",
+   "rate": "-25%"
+  },
+  {
+   "file": "w14-1.mp3",
+   "text": "Gândesc în română.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w14-2.mp3",
+   "text": "Simt mirosul de cafea.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w15-1.mp3",
+   "text": "Am visat marea.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w15-2.mp3",
+   "text": "Am uitat cheile.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w15-3.mp3",
+   "text": "Nu-mi amintesc numele lui.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w15-4.mp3",
+   "text": "Sper că vii.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w15-5.mp3",
+   "text": "Doriți ceva?",
+   "rate": "-25%"
+  },
+  {
+   "file": "w16-1.mp3",
+   "text": "Urăsc frigul.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w16-2.mp3",
+   "text": "Nu sufăr de alergii.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w16-3.mp3",
+   "text": "Mă bucur să te văd.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w16-4.mp3",
+   "text": "Mă tem de câini.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w16-5.mp3",
+   "text": "Nu te supăra!",
+   "rate": "-25%"
+  },
+  {
+   "file": "w17-1.mp3",
+   "text": "Mă relaxez în weekend.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w17-2.mp3",
+   "text": "Copiii se plictisesc.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w17-3.mp3",
+   "text": "Mă mir că a venit.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w17-4.mp3",
+   "text": "Admir munții.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w17-5.mp3",
+   "text": "Apreciez ajutorul tău.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w18-1.mp3",
+   "text": "Respect regulile.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w18-2.mp3",
+   "text": "Nu ignora mesajul!",
+   "rate": "-25%"
+  },
+  {
+   "file": "w18-3.mp3",
+   "text": "Prefer ceaiul.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w19-1.mp3",
+   "text": "Accept oferta.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w19-2.mp3",
+   "text": "A refuzat invitația.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w19-3.mp3",
+   "text": "Nu regret nimic.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w19-4.mp3",
+   "text": "Mă îndoiesc că vine.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w19-5.mp3",
+   "text": "Compar prețurile.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w20-1.mp3",
+   "text": "Nu judeca oamenii.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w20-2.mp3",
+   "text": "Am decis să plec.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w20-3.mp3",
+   "text": "Alege o culoare.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w20-4.mp3",
+   "text": "Nu mă pot concentra.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w20-5.mp3",
+   "text": "Meditez dimineața.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w21-1.mp3",
+   "text": "Locuiesc în București.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w21-2.mp3",
+   "text": "Ne mutăm luna viitoare.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w21-3.mp3",
+   "text": "Deschide fereastra, te rog.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w21-4.mp3",
+   "text": "Închid ușa.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w21-5.mp3",
+   "text": "Aprinde lumina!",
+   "rate": "-25%"
+  },
+  {
+   "file": "w22-1.mp3",
+   "text": "Sting lumina.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w22-2.mp3",
+   "text": "Spăl vasele.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w22-3.mp3",
+   "text": "Calc o cămașă.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w22-4.mp3",
+   "text": "Bunica coase un nasture.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w22-5.mp3",
+   "text": "Repar bicicleta.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w23-1.mp3",
+   "text": "Pun cheile pe masă.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w23-2.mp3",
+   "text": "Stau la coadă.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w23-3.mp3",
+   "text": "Mă uit la un film.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w23-4.mp3",
+   "text": "Privim apusul.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w24-1.mp3",
+   "text": "Caut ochelarii.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w24-2.mp3",
+   "text": "Am găsit un loc liber.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w24-3.mp3",
+   "text": "Am pierdut autobuzul.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w24-4.mp3",
+   "text": "Echipa noastră a câștigat.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w24-5.mp3",
+   "text": "Plătesc cu cardul.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w25-1.mp3",
+   "text": "Vând mașina veche.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w25-2.mp3",
+   "text": "Îmi împrumuți un pix?",
+   "rate": "-25%"
+  },
+  {
+   "file": "w25-3.mp3",
+   "text": "Vreau să devin profesor.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w25-4.mp3",
+   "text": "Filmul începe la nouă.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w25-5.mp3",
+   "text": "Am terminat lucrul.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w26-1.mp3",
+   "text": "Continuăm mâine.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w26-2.mp3",
+   "text": "Oprește muzica, te rog.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w26-3.mp3",
+   "text": "Te aștept la cafenea.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w26-4.mp3",
+   "text": "Încerc din nou.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w26-5.mp3",
+   "text": "Am reușit!",
+   "rate": "-25%"
+  },
+  {
+   "file": "w27-1.mp3",
+   "text": "Învăț română.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w27-2.mp3",
+   "text": "Ea predă matematică.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w27-3.mp3",
+   "text": "Studiez seara.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w28-1.mp3",
+   "text": "Repetă, te rog.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w28-2.mp3",
+   "text": "Traduc un text.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w28-3.mp3",
+   "text": "Număr până la zece.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w28-4.mp3",
+   "text": "Îți arăt orașul.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w28-5.mp3",
+   "text": "Duc copiii la școală.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w29-1.mp3",
+   "text": "Aduc vinul.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w29-2.mp3",
+   "text": "Port o geacă groasă.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w29-3.mp3",
+   "text": "Mă îmbrac repede.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w29-4.mp3",
+   "text": "Ține ușa, te rog.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w29-5.mp3",
+   "text": "Lasă-mă să văd.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w30-1.mp3",
+   "text": "Trecem strada.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w30-2.mp3",
+   "text": "Intrați, vă rog!",
+   "rate": "-25%"
+  },
+  {
+   "file": "w30-3.mp3",
+   "text": "Ieșim la plimbare.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w30-4.mp3",
+   "text": "Urc scările.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w30-5.mp3",
+   "text": "Cobor la stația următoare.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w31-1.mp3",
+   "text": "Am căzut pe gheață.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w31-2.mp3",
+   "text": "Câinele sare în apă.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w31-3.mp3",
+   "text": "Ne plimbăm în parc.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w32-1.mp3",
+   "text": "Mă odihnesc puțin.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w32-2.mp3",
+   "text": "Așază-te, te rog.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w32-3.mp3",
+   "text": "Trenul sosește la timp.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w32-4.mp3",
+   "text": "Mă întorc imediat.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w32-5.mp3",
+   "text": "Trăim o singură dată.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w33-1.mp3",
+   "text": "Copiii cresc repede.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w33-2.mp3",
+   "text": "Schimb trenul la Brașov.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w33-3.mp3",
+   "text": "Folosesc telefonul.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w33-4.mp3",
+   "text": "Construim o casă.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w33-5.mp3",
+   "text": "Am stricat telefonul.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w34-1.mp3",
+   "text": "Tai pâinea.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w34-2.mp3",
+   "text": "Umplu paharul cu apă.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w34-3.mp3",
+   "text": "Pregătesc micul dejun.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w34-4.mp3",
+   "text": "Organizăm o petrecere.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w34-5.mp3",
+   "text": "Planificăm vacanța.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w35-1.mp3",
+   "text": "Gustă supa!",
+   "rate": "-25%"
+  },
+  {
+   "file": "w35-2.mp3",
+   "text": "Florile miros frumos.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w35-3.mp3",
+   "text": "Nu atinge!",
+   "rate": "-25%"
+  },
+  {
+   "file": "w35-4.mp3",
+   "text": "M-am îmbolnăvit de gripă.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w35-5.mp3",
+   "text": "Pot să te întreb ceva?",
+   "rate": "-25%"
+  },
+  {
+   "file": "w36-1.mp3",
+   "text": "Bunicul povestește o poveste.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w36-2.mp3",
+   "text": "Discutăm mâine.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w36-3.mp3",
+   "text": "Nu striga!",
+   "rate": "-25%"
+  },
+  {
+   "file": "w37-1.mp3",
+   "text": "Tac și ascult.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w37-2.mp3",
+   "text": "Pictez un tablou.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w37-3.mp3",
+   "text": "Descarc aplicația.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w37-4.mp3",
+   "text": "Îmi încarc telefonul.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w37-5.mp3",
+   "text": "Salvez documentul.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w38-1.mp3",
+   "text": "Șterg masa.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w38-2.mp3",
+   "text": "Verific e-mailul.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w38-3.mp3",
+   "text": "Semnați aici, vă rog.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w38-4.mp3",
+   "text": "Completez formularul.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w38-5.mp3",
+   "text": "Am rezervat o masă.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w39-1.mp3",
+   "text": "Am anulat zborul.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w39-2.mp3",
+   "text": "Comandăm o pizza.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w39-3.mp3",
+   "text": "Închiriem un apartament.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w39-4.mp3",
+   "text": "Economisesc bani.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w39-5.mp3",
+   "text": "Cheltuiesc prea mult.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w40-1.mp3",
+   "text": "Firma angajează oameni.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w40-2.mp3",
+   "text": "Unde pot să parchez?",
+   "rate": "-25%"
+  },
+  {
+   "file": "w40-3.mp3",
+   "text": "Pornesc mașina.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w41-1.mp3",
+   "text": "Mă grăbesc la muncă.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w41-2.mp3",
+   "text": "Am întârziat zece minute.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w41-3.mp3",
+   "text": "Am prins trenul.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w41-4.mp3",
+   "text": "Arunc gunoiul.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w41-5.mp3",
+   "text": "Ridic mâna.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w42-1.mp3",
+   "text": "Împinge ușa.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w42-2.mp3",
+   "text": "Trage ușa.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w42-3.mp3",
+   "text": "Cineva bate la ușă.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w42-4.mp3",
+   "text": "Nu te-am recunoscut!",
+   "rate": "-25%"
+  },
+  {
+   "file": "w42-5.mp3",
+   "text": "Nu minți!",
+   "rate": "-25%"
+  },
+  {
+   "file": "w43-1.mp3",
+   "text": "Îți promit.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w43-2.mp3",
+   "text": "Te iert.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w43-3.mp3",
+   "text": "Mă scuzați!",
+   "rate": "-25%"
+  },
+  {
+   "file": "w43-4.mp3",
+   "text": "M-ai convins.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w43-5.mp3",
+   "text": "Vă recomand supa.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w44-1.mp3",
+   "text": "Îmi permiteți?",
+   "rate": "-25%"
+  },
+  {
+   "file": "w44-2.mp3",
+   "text": "Fumatul este interzis.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w44-3.mp3",
+   "text": "Protejăm natura.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w44-4.mp3",
+   "text": "Îngrijesc florile.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w45-1.mp3",
+   "text": "Hrănesc pisica.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w45-2.mp3",
+   "text": "Profesoara mă laudă.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w45-3.mp3",
+   "text": "Nu critica!",
+   "rate": "-25%"
+  },
+  {
+   "file": "w45-4.mp3",
+   "text": "Nu ne certăm.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w45-5.mp3",
+   "text": "Ne-am împăcat.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w46-1.mp3",
+   "text": "Ne căsătorim în iunie.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w46-2.mp3",
+   "text": "M-am îndrăgostit.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w46-3.mp3",
+   "text": "Ne distrăm la petrecere.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w46-4.mp3",
+   "text": "Sărbătorim Crăciunul.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w46-5.mp3",
+   "text": "Îți ofer un cadou.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w47-1.mp3",
+   "text": "Împărțim prăjitura.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w47-2.mp3",
+   "text": "Adun frunze.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w47-3.mp3",
+   "text": "Schiem la munte.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w47-4.mp3",
+   "text": "Mă antrenez la sală.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w47-5.mp3",
+   "text": "Urmăresc un serial.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w48-1.mp3",
+   "text": "Am observat ceva.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w48-2.mp3",
+   "text": "Am descoperit un restaurant nou.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w48-3.mp3",
+   "text": "Cine a inventat telefonul?",
+   "rate": "-25%"
+  },
+  {
+   "file": "w48-4.mp3",
+   "text": "Creez un site.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w48-5.mp3",
+   "text": "Îmi imaginez vacanța.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w49-1.mp3",
+   "text": "Ghicește!",
+   "rate": "-25%"
+  },
+  {
+   "file": "w49-2.mp3",
+   "text": "Contează pentru mine.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w49-3.mp3",
+   "text": "Merită!",
+   "rate": "-25%"
+  },
+  {
+   "file": "w50-1.mp3",
+   "text": "Depinde de vreme.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w50-2.mp3",
+   "text": "Există o soluție.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w50-3.mp3",
+   "text": "Ce s-a întâmplat?",
+   "rate": "-25%"
+  },
+  {
+   "file": "w50-4.mp3",
+   "text": "Soarele apare.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w50-5.mp3",
+   "text": "Pisica a dispărut.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w51-1.mp3",
+   "text": "M-am obișnuit cu frigul.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w51-2.mp3",
+   "text": "Mă culc devreme.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w51-3.mp3",
+   "text": "Mă pieptăn dimineața.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w51-4.mp3",
+   "text": "Mătur bucătăria.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w51-5.mp3",
+   "text": "Ud florile.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w52-1.mp3",
+   "text": "Plantăm un copac.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w52-2.mp3",
+   "text": "Fierb apă pentru ceai.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w52-3.mp3",
+   "text": "Prăjesc ouă.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w52-4.mp3",
+   "text": "Coc o prăjitură.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w52-5.mp3",
+   "text": "Amestecă bine!",
+   "rate": "-25%"
+  },
+  {
+   "file": "w53-1.mp3",
+   "text": "Torn apă în pahar.",
+   "rate": "-25%"
+  },
+  {
+   "file": "w53-2.mp3",
+   "text": "Vizităm Sibiul.",
+   "rate": "-25%"
+  }
+ ],
  "qr": [
   {
    "file": "m1.png",

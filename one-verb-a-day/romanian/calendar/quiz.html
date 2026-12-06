@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Weekly quiz · One Verb a Day Romanian</title>
+<style>body{font-family:system-ui,-apple-system,sans-serif;background:#fbf7f0;color:#1f2433;margin:0;padding:20px}main{max-width:540px;margin:auto}
+h1{font-family:Georgia,serif;margin:.2em 0}h2{margin:1.4em 0 .4em;font-size:1.1rem}.k{letter-spacing:2px;font-size:.75rem;font-weight:700}
+.v{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #e6dfd1;border-radius:14px;padding:10px 12px;margin:7px 0;cursor:pointer}
+.p{width:38px;height:38px;border-radius:50%;color:#fff;display:flex;align-items:center;justify-content:center;flex:none}.v b{font-size:1.05rem}.v span{color:#6b6355;font-size:.88rem}
+.btn{display:block;text-align:center;padding:13px;border-radius:12px;color:#fff;text-decoration:none;font-weight:700;margin:8px 0;border:0;width:100%;font-size:1rem;cursor:pointer}
+.card{background:#fff;border:1px solid #e6dfd1;border-radius:14px;padding:12px 14px;margin:8px 0}.hid{filter:blur(6px);cursor:pointer}a{color:inherit} .opt{display:block;width:100%;text-align:left;padding:12px 14px;margin:7px 0;border-radius:12px;border:1px solid #e6dfd1;background:#fff;font-size:1rem;cursor:pointer}.ok{background:#d9f2e3;border-color:#2e8b57}.no{background:#f9dcd9;border-color:#c0392b}</style></head>
+<body><main><div class="k" style="color:#c0392b">ONE VERB A DAY · ROMANIAN · WEEKLY QUIZ</div><h1 id="t">Quiz</h1><div id="q"></div><p><a href="javascript:history.back()">← back</a></p></main>
+<script>
+const w=new URLSearchParams(location.search).get('w');
+fetch('data.json').then(r=>r.json()).then(D=>{
+ const V=D.verbs, W=D.weeks[w]; if(!W){document.getElementById('q').textContent='Week not found.';return;}
+ const pick=(a,n)=>a.slice().sort(()=>Math.random()-.5).slice(0,n);
+ const earlier=[];for(const k in D.weeks){if(+k<+w&&+k>=+w-4)earlier.push(...D.weeks[k].verbs)}
+ const Q=[];
+ const mk=(i,kind)=>{const v=V[i];const others=pick(V.map((_,j)=>j).filter(j=>j!==i),3);
+  if(kind==0)return{q:'What does <b>'+v[0]+'</b> mean?',a:v[1],o:others.map(j=>V[j][1])};
+  if(kind==1)return{q:'Ieri ___ . <span style="color:#6b6355">('+v[0]+', yesterday)</span>',a:v[3],o:others.map(j=>V[j][3])};
+  if(kind==2)return{q:'Mâine ___ . <span style="color:#6b6355">('+v[0]+', tomorrow)</span>',a:v[4],o:others.map(j=>V[j][4])};
+  return{q:'Acum ___ . <span style="color:#6b6355">('+v[0]+', now)</span>',a:v[2],o:others.map(j=>V[j][2])};};
+ W.verbs.forEach((i,n)=>{Q.push(mk(i,0));Q.push(mk(i,1+n%3));});
+ pick(earlier,3).forEach((i,n)=>Q.push(Object.assign(mk(i,n%4),{rev:1})));
+ let s=0,n=0;document.getElementById('t').textContent='Quiz · '+Q.length+' questions';
+ const box=document.getElementById('q');
+ const show=()=>{if(n>=Q.length){box.innerHTML='<div class="card"><h2>'+s+' / '+Q.length+'</h2><p>'+(s>=Q.length-2?'Super! Bravo! 🎉':'Mark the verbs you missed and say 5 sentences with each tomorrow.')+'</p></div>';return;}
+  const x=Q[n];const opts=pick([x.a,...x.o],4);
+  box.innerHTML='<p style="color:#6b6355">'+(n+1)+' / '+Q.length+(x.rev?' · ↻ from earlier weeks':'')+'</p><h2>'+x.q+'</h2>'+opts.map(o=>'<button class="opt">'+o+'</button>').join('');
+  box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const ok=b.textContent===x.a;if(ok)s++;b.classList.add(ok?'ok':'no');
+   box.querySelectorAll('.opt').forEach(c=>{if(c.textContent===x.a)c.classList.add('ok');c.onclick=null});setTimeout(()=>{n++;show()},ok?700:1600);});};
+ show();});
+</script></body></html>
