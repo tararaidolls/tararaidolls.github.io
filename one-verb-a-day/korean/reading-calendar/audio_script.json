@@ -1,0 +1,1220 @@
+{
+ "voice": "ko-KR-SunHiNeural",
+ "gtts_lang": "ko",
+ "items": [
+  {
+   "file": "i1.mp3",
+   "text": "아",
+   "rate": "-20%"
+  },
+  {
+   "file": "e1.mp3",
+   "text": "아이",
+   "rate": "-15%"
+  },
+  {
+   "file": "i2.mp3",
+   "text": "어",
+   "rate": "-20%"
+  },
+  {
+   "file": "e2.mp3",
+   "text": "어머",
+   "rate": "-15%"
+  },
+  {
+   "file": "i3.mp3",
+   "text": "오",
+   "rate": "-20%"
+  },
+  {
+   "file": "e3.mp3",
+   "text": "오이",
+   "rate": "-15%"
+  },
+  {
+   "file": "i4.mp3",
+   "text": "우",
+   "rate": "-20%"
+  },
+  {
+   "file": "e4.mp3",
+   "text": "우유",
+   "rate": "-15%"
+  },
+  {
+   "file": "i5.mp3",
+   "text": "으",
+   "rate": "-20%"
+  },
+  {
+   "file": "e5.mp3",
+   "text": "그",
+   "rate": "-15%"
+  },
+  {
+   "file": "i6.mp3",
+   "text": "이",
+   "rate": "-20%"
+  },
+  {
+   "file": "e6.mp3",
+   "text": "이",
+   "rate": "-15%"
+  },
+  {
+   "file": "i7.mp3",
+   "text": "아",
+   "rate": "-20%"
+  },
+  {
+   "file": "e7.mp3",
+   "text": "아",
+   "rate": "-15%"
+  },
+  {
+   "file": "i8.mp3",
+   "text": "나",
+   "rate": "-20%"
+  },
+  {
+   "file": "e8.mp3",
+   "text": "나",
+   "rate": "-15%"
+  },
+  {
+   "file": "i9.mp3",
+   "text": "마",
+   "rate": "-20%"
+  },
+  {
+   "file": "e9.mp3",
+   "text": "엄마",
+   "rate": "-15%"
+  },
+  {
+   "file": "i10.mp3",
+   "text": "라",
+   "rate": "-20%"
+  },
+  {
+   "file": "e10.mp3",
+   "text": "라면",
+   "rate": "-15%"
+  },
+  {
+   "file": "i11.mp3",
+   "text": "가",
+   "rate": "-20%"
+  },
+  {
+   "file": "e11.mp3",
+   "text": "고기",
+   "rate": "-15%"
+  },
+  {
+   "file": "i12.mp3",
+   "text": "다",
+   "rate": "-20%"
+  },
+  {
+   "file": "e12.mp3",
+   "text": "다리",
+   "rate": "-15%"
+  },
+  {
+   "file": "i13.mp3",
+   "text": "바",
+   "rate": "-20%"
+  },
+  {
+   "file": "e13.mp3",
+   "text": "바다",
+   "rate": "-15%"
+  },
+  {
+   "file": "i14.mp3",
+   "text": "사",
+   "rate": "-20%"
+  },
+  {
+   "file": "e14.mp3",
+   "text": "사자",
+   "rate": "-15%"
+  },
+  {
+   "file": "i15.mp3",
+   "text": "자",
+   "rate": "-20%"
+  },
+  {
+   "file": "e15.mp3",
+   "text": "자",
+   "rate": "-15%"
+  },
+  {
+   "file": "i16.mp3",
+   "text": "하",
+   "rate": "-20%"
+  },
+  {
+   "file": "e16.mp3",
+   "text": "하나",
+   "rate": "-15%"
+  },
+  {
+   "file": "i17.mp3",
+   "text": "카",
+   "rate": "-20%"
+  },
+  {
+   "file": "e17.mp3",
+   "text": "커피",
+   "rate": "-15%"
+  },
+  {
+   "file": "i18.mp3",
+   "text": "타",
+   "rate": "-20%"
+  },
+  {
+   "file": "e18.mp3",
+   "text": "토마토",
+   "rate": "-15%"
+  },
+  {
+   "file": "i19.mp3",
+   "text": "파",
+   "rate": "-20%"
+  },
+  {
+   "file": "e19.mp3",
+   "text": "피자",
+   "rate": "-15%"
+  },
+  {
+   "file": "i20.mp3",
+   "text": "차",
+   "rate": "-20%"
+  },
+  {
+   "file": "e20.mp3",
+   "text": "차",
+   "rate": "-15%"
+  },
+  {
+   "file": "i21.mp3",
+   "text": "애",
+   "rate": "-20%"
+  },
+  {
+   "file": "e21.mp3",
+   "text": "개",
+   "rate": "-15%"
+  },
+  {
+   "file": "i22.mp3",
+   "text": "에",
+   "rate": "-20%"
+  },
+  {
+   "file": "e22.mp3",
+   "text": "게",
+   "rate": "-15%"
+  },
+  {
+   "file": "i23.mp3",
+   "text": "야",
+   "rate": "-20%"
+  },
+  {
+   "file": "e23.mp3",
+   "text": "야구",
+   "rate": "-15%"
+  },
+  {
+   "file": "i24.mp3",
+   "text": "여",
+   "rate": "-20%"
+  },
+  {
+   "file": "e24.mp3",
+   "text": "여기",
+   "rate": "-15%"
+  },
+  {
+   "file": "i25.mp3",
+   "text": "요",
+   "rate": "-20%"
+  },
+  {
+   "file": "e25.mp3",
+   "text": "요리",
+   "rate": "-15%"
+  },
+  {
+   "file": "i26.mp3",
+   "text": "유",
+   "rate": "-20%"
+  },
+  {
+   "file": "e26.mp3",
+   "text": "유리",
+   "rate": "-15%"
+  },
+  {
+   "file": "i27.mp3",
+   "text": "와",
+   "rate": "-20%"
+  },
+  {
+   "file": "e27.mp3",
+   "text": "사과",
+   "rate": "-15%"
+  },
+  {
+   "file": "i28.mp3",
+   "text": "워",
+   "rate": "-20%"
+  },
+  {
+   "file": "e28.mp3",
+   "text": "뭐",
+   "rate": "-15%"
+  },
+  {
+   "file": "i29.mp3",
+   "text": "까",
+   "rate": "-20%"
+  },
+  {
+   "file": "e29.mp3",
+   "text": "꼬리",
+   "rate": "-15%"
+  },
+  {
+   "file": "i30.mp3",
+   "text": "따",
+   "rate": "-20%"
+  },
+  {
+   "file": "e30.mp3",
+   "text": "딸기",
+   "rate": "-15%"
+  },
+  {
+   "file": "i31.mp3",
+   "text": "빠",
+   "rate": "-20%"
+  },
+  {
+   "file": "e31.mp3",
+   "text": "빵",
+   "rate": "-15%"
+  },
+  {
+   "file": "i32.mp3",
+   "text": "싸",
+   "rate": "-20%"
+  },
+  {
+   "file": "e32.mp3",
+   "text": "싸요",
+   "rate": "-15%"
+  },
+  {
+   "file": "i33.mp3",
+   "text": "짜",
+   "rate": "-20%"
+  },
+  {
+   "file": "e33.mp3",
+   "text": "짜요",
+   "rate": "-15%"
+  },
+  {
+   "file": "i34.mp3",
+   "text": "외",
+   "rate": "-20%"
+  },
+  {
+   "file": "e34.mp3",
+   "text": "회사",
+   "rate": "-15%"
+  },
+  {
+   "file": "i35.mp3",
+   "text": "위",
+   "rate": "-20%"
+  },
+  {
+   "file": "e35.mp3",
+   "text": "귀",
+   "rate": "-15%"
+  },
+  {
+   "file": "i36.mp3",
+   "text": "의",
+   "rate": "-20%"
+  },
+  {
+   "file": "e36.mp3",
+   "text": "의사",
+   "rate": "-15%"
+  },
+  {
+   "file": "i37.mp3",
+   "text": "얘",
+   "rate": "-20%"
+  },
+  {
+   "file": "e37.mp3",
+   "text": "얘",
+   "rate": "-15%"
+  },
+  {
+   "file": "i38.mp3",
+   "text": "예",
+   "rate": "-20%"
+  },
+  {
+   "file": "e38.mp3",
+   "text": "예",
+   "rate": "-15%"
+  },
+  {
+   "file": "i39.mp3",
+   "text": "왜",
+   "rate": "-20%"
+  },
+  {
+   "file": "e39.mp3",
+   "text": "왜",
+   "rate": "-15%"
+  },
+  {
+   "file": "i40.mp3",
+   "text": "웨",
+   "rate": "-20%"
+  },
+  {
+   "file": "e40.mp3",
+   "text": "웨이터",
+   "rate": "-15%"
+  },
+  {
+   "file": "i41.mp3",
+   "text": "책",
+   "rate": "-20%"
+  },
+  {
+   "file": "i42.mp3",
+   "text": "산",
+   "rate": "-20%"
+  },
+  {
+   "file": "i43.mp3",
+   "text": "물",
+   "rate": "-20%"
+  },
+  {
+   "file": "i44.mp3",
+   "text": "밤",
+   "rate": "-20%"
+  },
+  {
+   "file": "i45.mp3",
+   "text": "밥",
+   "rate": "-20%"
+  },
+  {
+   "file": "i46.mp3",
+   "text": "강",
+   "rate": "-20%"
+  },
+  {
+   "file": "i47.mp3",
+   "text": "옷",
+   "rate": "-20%"
+  },
+  {
+   "file": "i48.mp3",
+   "text": "음악",
+   "rate": "-20%"
+  },
+  {
+   "file": "i49.mp3",
+   "text": "커피",
+   "rate": "-20%"
+  },
+  {
+   "file": "i50.mp3",
+   "text": "녹차",
+   "rate": "-20%"
+  },
+  {
+   "file": "i51.mp3",
+   "text": "우유",
+   "rate": "-20%"
+  },
+  {
+   "file": "i52.mp3",
+   "text": "차",
+   "rate": "-20%"
+  },
+  {
+   "file": "i53.mp3",
+   "text": "빵",
+   "rate": "-20%"
+  },
+  {
+   "file": "i54.mp3",
+   "text": "떡볶이",
+   "rate": "-20%"
+  },
+  {
+   "file": "i55.mp3",
+   "text": "김치",
+   "rate": "-20%"
+  },
+  {
+   "file": "i56.mp3",
+   "text": "라면",
+   "rate": "-20%"
+  },
+  {
+   "file": "i57.mp3",
+   "text": "사과",
+   "rate": "-20%"
+  },
+  {
+   "file": "i58.mp3",
+   "text": "고기",
+   "rate": "-20%"
+  },
+  {
+   "file": "i59.mp3",
+   "text": "케이크",
+   "rate": "-20%"
+  },
+  {
+   "file": "i60.mp3",
+   "text": "주스",
+   "rate": "-20%"
+  },
+  {
+   "file": "i61.mp3",
+   "text": "메뉴",
+   "rate": "-20%"
+  },
+  {
+   "file": "i62.mp3",
+   "text": "카페",
+   "rate": "-20%"
+  },
+  {
+   "file": "i63.mp3",
+   "text": "맛있어요",
+   "rate": "-20%"
+  },
+  {
+   "file": "i64.mp3",
+   "text": "주세요",
+   "rate": "-20%"
+  },
+  {
+   "file": "i65.mp3",
+   "text": "엄마",
+   "rate": "-20%"
+  },
+  {
+   "file": "i66.mp3",
+   "text": "아빠",
+   "rate": "-20%"
+  },
+  {
+   "file": "i67.mp3",
+   "text": "언니",
+   "rate": "-20%"
+  },
+  {
+   "file": "i68.mp3",
+   "text": "오빠",
+   "rate": "-20%"
+  },
+  {
+   "file": "i69.mp3",
+   "text": "누나",
+   "rate": "-20%"
+  },
+  {
+   "file": "i70.mp3",
+   "text": "형",
+   "rate": "-20%"
+  },
+  {
+   "file": "i71.mp3",
+   "text": "동생",
+   "rate": "-20%"
+  },
+  {
+   "file": "i72.mp3",
+   "text": "친구",
+   "rate": "-20%"
+  },
+  {
+   "file": "i73.mp3",
+   "text": "아이",
+   "rate": "-20%"
+  },
+  {
+   "file": "i74.mp3",
+   "text": "사람",
+   "rate": "-20%"
+  },
+  {
+   "file": "i75.mp3",
+   "text": "선생님",
+   "rate": "-20%"
+  },
+  {
+   "file": "i76.mp3",
+   "text": "학생",
+   "rate": "-20%"
+  },
+  {
+   "file": "i77.mp3",
+   "text": "가족",
+   "rate": "-20%"
+  },
+  {
+   "file": "i78.mp3",
+   "text": "할머니",
+   "rate": "-20%"
+  },
+  {
+   "file": "i79.mp3",
+   "text": "할아버지",
+   "rate": "-20%"
+  },
+  {
+   "file": "i80.mp3",
+   "text": "아기",
+   "rate": "-20%"
+  },
+  {
+   "file": "i81.mp3",
+   "text": "집",
+   "rate": "-20%"
+  },
+  {
+   "file": "i82.mp3",
+   "text": "학교",
+   "rate": "-20%"
+  },
+  {
+   "file": "i83.mp3",
+   "text": "병원",
+   "rate": "-20%"
+  },
+  {
+   "file": "i84.mp3",
+   "text": "은행",
+   "rate": "-20%"
+  },
+  {
+   "file": "i85.mp3",
+   "text": "시장",
+   "rate": "-20%"
+  },
+  {
+   "file": "i86.mp3",
+   "text": "역",
+   "rate": "-20%"
+  },
+  {
+   "file": "i87.mp3",
+   "text": "지하철",
+   "rate": "-20%"
+  },
+  {
+   "file": "i88.mp3",
+   "text": "버스",
+   "rate": "-20%"
+  },
+  {
+   "file": "i89.mp3",
+   "text": "택시",
+   "rate": "-20%"
+  },
+  {
+   "file": "i90.mp3",
+   "text": "길",
+   "rate": "-20%"
+  },
+  {
+   "file": "i91.mp3",
+   "text": "입구",
+   "rate": "-20%"
+  },
+  {
+   "file": "i92.mp3",
+   "text": "출구",
+   "rate": "-20%"
+  },
+  {
+   "file": "i93.mp3",
+   "text": "화장실",
+   "rate": "-20%"
+  },
+  {
+   "file": "i94.mp3",
+   "text": "왼쪽",
+   "rate": "-20%"
+  },
+  {
+   "file": "i95.mp3",
+   "text": "오른쪽",
+   "rate": "-20%"
+  },
+  {
+   "file": "i96.mp3",
+   "text": "공항",
+   "rate": "-20%"
+  },
+  {
+   "file": "i97.mp3",
+   "text": "사랑해",
+   "rate": "-20%"
+  },
+  {
+   "file": "i98.mp3",
+   "text": "미안해",
+   "rate": "-20%"
+  },
+  {
+   "file": "i99.mp3",
+   "text": "괜찮아",
+   "rate": "-20%"
+  },
+  {
+   "file": "i100.mp3",
+   "text": "진짜",
+   "rate": "-20%"
+  },
+  {
+   "file": "i101.mp3",
+   "text": "대박",
+   "rate": "-20%"
+  },
+  {
+   "file": "i102.mp3",
+   "text": "잠깐만",
+   "rate": "-20%"
+  },
+  {
+   "file": "i103.mp3",
+   "text": "화이팅",
+   "rate": "-20%"
+  },
+  {
+   "file": "i104.mp3",
+   "text": "아니야",
+   "rate": "-20%"
+  },
+  {
+   "file": "i105.mp3",
+   "text": "왜",
+   "rate": "-20%"
+  },
+  {
+   "file": "i106.mp3",
+   "text": "어떡해",
+   "rate": "-20%"
+  },
+  {
+   "file": "i107.mp3",
+   "text": "보고 싶어",
+   "rate": "-20%"
+  },
+  {
+   "file": "i108.mp3",
+   "text": "고마워",
+   "rate": "-20%"
+  },
+  {
+   "file": "i109.mp3",
+   "text": "알았어",
+   "rate": "-20%"
+  },
+  {
+   "file": "i110.mp3",
+   "text": "배고파",
+   "rate": "-20%"
+  },
+  {
+   "file": "i111.mp3",
+   "text": "가자",
+   "rate": "-20%"
+  },
+  {
+   "file": "i112.mp3",
+   "text": "어머",
+   "rate": "-20%"
+  },
+  {
+   "file": "i113.mp3",
+   "text": "방",
+   "rate": "-20%"
+  },
+  {
+   "file": "i114.mp3",
+   "text": "문",
+   "rate": "-20%"
+  },
+  {
+   "file": "i115.mp3",
+   "text": "창문",
+   "rate": "-20%"
+  },
+  {
+   "file": "i116.mp3",
+   "text": "침대",
+   "rate": "-20%"
+  },
+  {
+   "file": "i117.mp3",
+   "text": "거울",
+   "rate": "-20%"
+  },
+  {
+   "file": "i118.mp3",
+   "text": "의자",
+   "rate": "-20%"
+  },
+  {
+   "file": "i119.mp3",
+   "text": "책상",
+   "rate": "-20%"
+  },
+  {
+   "file": "i120.mp3",
+   "text": "컴퓨터",
+   "rate": "-20%"
+  },
+  {
+   "file": "i121.mp3",
+   "text": "전화",
+   "rate": "-20%"
+  },
+  {
+   "file": "i122.mp3",
+   "text": "모자",
+   "rate": "-20%"
+  },
+  {
+   "file": "i123.mp3",
+   "text": "신발",
+   "rate": "-20%"
+  },
+  {
+   "file": "i124.mp3",
+   "text": "가방",
+   "rate": "-20%"
+  },
+  {
+   "file": "i125.mp3",
+   "text": "시계",
+   "rate": "-20%"
+  },
+  {
+   "file": "i126.mp3",
+   "text": "열쇠",
+   "rate": "-20%"
+  },
+  {
+   "file": "i127.mp3",
+   "text": "사진",
+   "rate": "-20%"
+  },
+  {
+   "file": "i128.mp3",
+   "text": "텔레비전",
+   "rate": "-20%"
+  },
+  {
+   "file": "i129.mp3",
+   "text": "하나",
+   "rate": "-20%"
+  },
+  {
+   "file": "i130.mp3",
+   "text": "둘",
+   "rate": "-20%"
+  },
+  {
+   "file": "i131.mp3",
+   "text": "셋",
+   "rate": "-20%"
+  },
+  {
+   "file": "i132.mp3",
+   "text": "넷",
+   "rate": "-20%"
+  },
+  {
+   "file": "i133.mp3",
+   "text": "다섯",
+   "rate": "-20%"
+  },
+  {
+   "file": "i134.mp3",
+   "text": "일",
+   "rate": "-20%"
+  },
+  {
+   "file": "i135.mp3",
+   "text": "이",
+   "rate": "-20%"
+  },
+  {
+   "file": "i136.mp3",
+   "text": "삼",
+   "rate": "-20%"
+  },
+  {
+   "file": "i137.mp3",
+   "text": "십",
+   "rate": "-20%"
+  },
+  {
+   "file": "i138.mp3",
+   "text": "백",
+   "rate": "-20%"
+  },
+  {
+   "file": "i139.mp3",
+   "text": "천",
+   "rate": "-20%"
+  },
+  {
+   "file": "i140.mp3",
+   "text": "원",
+   "rate": "-20%"
+  },
+  {
+   "file": "i141.mp3",
+   "text": "시",
+   "rate": "-20%"
+  },
+  {
+   "file": "i142.mp3",
+   "text": "분",
+   "rate": "-20%"
+  },
+  {
+   "file": "i143.mp3",
+   "text": "오늘",
+   "rate": "-20%"
+  },
+  {
+   "file": "i144.mp3",
+   "text": "내일",
+   "rate": "-20%"
+  },
+  {
+   "file": "i145.mp3",
+   "text": "좋아요",
+   "rate": "-20%"
+  },
+  {
+   "file": "i146.mp3",
+   "text": "싫어요",
+   "rate": "-20%"
+  },
+  {
+   "file": "i147.mp3",
+   "text": "행복",
+   "rate": "-20%"
+  },
+  {
+   "file": "i148.mp3",
+   "text": "기뻐요",
+   "rate": "-20%"
+  },
+  {
+   "file": "i149.mp3",
+   "text": "슬퍼요",
+   "rate": "-20%"
+  },
+  {
+   "file": "i150.mp3",
+   "text": "피곤해요",
+   "rate": "-20%"
+  },
+  {
+   "file": "i151.mp3",
+   "text": "아파요",
+   "rate": "-20%"
+  },
+  {
+   "file": "i152.mp3",
+   "text": "더워요",
+   "rate": "-20%"
+  },
+  {
+   "file": "i153.mp3",
+   "text": "추워요",
+   "rate": "-20%"
+  },
+  {
+   "file": "i154.mp3",
+   "text": "날씨",
+   "rate": "-20%"
+  },
+  {
+   "file": "i155.mp3",
+   "text": "비",
+   "rate": "-20%"
+  },
+  {
+   "file": "i156.mp3",
+   "text": "눈",
+   "rate": "-20%"
+  },
+  {
+   "file": "i157.mp3",
+   "text": "바람",
+   "rate": "-20%"
+  },
+  {
+   "file": "i158.mp3",
+   "text": "해",
+   "rate": "-20%"
+  },
+  {
+   "file": "i159.mp3",
+   "text": "봄",
+   "rate": "-20%"
+  },
+  {
+   "file": "i160.mp3",
+   "text": "겨울",
+   "rate": "-20%"
+  },
+  {
+   "file": "i161.mp3",
+   "text": "공부",
+   "rate": "-20%"
+  },
+  {
+   "file": "i162.mp3",
+   "text": "숙제",
+   "rate": "-20%"
+  },
+  {
+   "file": "i163.mp3",
+   "text": "시험",
+   "rate": "-20%"
+  },
+  {
+   "file": "i164.mp3",
+   "text": "수업",
+   "rate": "-20%"
+  },
+  {
+   "file": "i165.mp3",
+   "text": "연필",
+   "rate": "-20%"
+  },
+  {
+   "file": "i166.mp3",
+   "text": "공책",
+   "rate": "-20%"
+  },
+  {
+   "file": "i167.mp3",
+   "text": "회사",
+   "rate": "-20%"
+  },
+  {
+   "file": "i168.mp3",
+   "text": "직업",
+   "rate": "-20%"
+  },
+  {
+   "file": "i169.mp3",
+   "text": "회의",
+   "rate": "-20%"
+  },
+  {
+   "file": "i170.mp3",
+   "text": "이메일",
+   "rate": "-20%"
+  },
+  {
+   "file": "i171.mp3",
+   "text": "돈",
+   "rate": "-20%"
+  },
+  {
+   "file": "i172.mp3",
+   "text": "시간",
+   "rate": "-20%"
+  },
+  {
+   "file": "i173.mp3",
+   "text": "질문",
+   "rate": "-20%"
+  },
+  {
+   "file": "i174.mp3",
+   "text": "한국어",
+   "rate": "-20%"
+  },
+  {
+   "file": "i175.mp3",
+   "text": "영어",
+   "rate": "-20%"
+  },
+  {
+   "file": "i176.mp3",
+   "text": "단어",
+   "rate": "-20%"
+  },
+  {
+   "file": "i177.mp3",
+   "text": "안녕하세요",
+   "rate": "-20%"
+  },
+  {
+   "file": "i178.mp3",
+   "text": "감사합니다",
+   "rate": "-20%"
+  },
+  {
+   "file": "i179.mp3",
+   "text": "네",
+   "rate": "-20%"
+  },
+  {
+   "file": "i180.mp3",
+   "text": "아니요",
+   "rate": "-20%"
+  },
+  {
+   "file": "i181.mp3",
+   "text": "죄송합니다",
+   "rate": "-20%"
+  },
+  {
+   "file": "i182.mp3",
+   "text": "괜찮아요",
+   "rate": "-20%"
+  },
+  {
+   "file": "i183.mp3",
+   "text": "얼마예요?",
+   "rate": "-20%"
+  },
+  {
+   "file": "i184.mp3",
+   "text": "어디예요?",
+   "rate": "-20%"
+  },
+  {
+   "file": "i185.mp3",
+   "text": "몰라요",
+   "rate": "-20%"
+  },
+  {
+   "file": "i186.mp3",
+   "text": "알겠어요",
+   "rate": "-20%"
+  },
+  {
+   "file": "i187.mp3",
+   "text": "잠시만요",
+   "rate": "-20%"
+  },
+  {
+   "file": "i188.mp3",
+   "text": "맛있게 드세요",
+   "rate": "-20%"
+  },
+  {
+   "file": "i189.mp3",
+   "text": "생일 축하해요",
+   "rate": "-20%"
+  },
+  {
+   "file": "i190.mp3",
+   "text": "또 만나요",
+   "rate": "-20%"
+  },
+  {
+   "file": "i191.mp3",
+   "text": "안녕히 가세요",
+   "rate": "-20%"
+  },
+  {
+   "file": "i192.mp3",
+   "text": "사랑해요",
+   "rate": "-20%"
+  }
+ ],
+ "qr": [
+  {
+   "file": "p1.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/korean/reading-calendar/1.html"
+  },
+  {
+   "file": "p2.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/korean/reading-calendar/2.html"
+  },
+  {
+   "file": "p3.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/korean/reading-calendar/3.html"
+  },
+  {
+   "file": "p4.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/korean/reading-calendar/4.html"
+  },
+  {
+   "file": "p5.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/korean/reading-calendar/5.html"
+  },
+  {
+   "file": "p6.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/korean/reading-calendar/6.html"
+  },
+  {
+   "file": "p7.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/korean/reading-calendar/7.html"
+  },
+  {
+   "file": "p8.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/korean/reading-calendar/8.html"
+  },
+  {
+   "file": "p9.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/korean/reading-calendar/9.html"
+  },
+  {
+   "file": "p10.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/korean/reading-calendar/10.html"
+  },
+  {
+   "file": "p11.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/korean/reading-calendar/11.html"
+  },
+  {
+   "file": "p12.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/korean/reading-calendar/12.html"
+  },
+  {
+   "file": "hub.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/korean/reading-calendar/index.html"
+  }
+ ]
+}
