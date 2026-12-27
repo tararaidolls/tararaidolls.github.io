@@ -1,0 +1,1090 @@
+{
+ "voice": "de-DE-KatjaNeural",
+ "gtts_lang": "de",
+ "items": [
+  {
+   "file": "u1-w1.mp3",
+   "text": "der Bahnhof",
+   "rate": "-10%"
+  },
+  {
+   "file": "u1-w2.mp3",
+   "text": "der Hauptbahnhof",
+   "rate": "-10%"
+  },
+  {
+   "file": "u1-w3.mp3",
+   "text": "die Fahrkarte",
+   "rate": "-10%"
+  },
+  {
+   "file": "u1-w4.mp3",
+   "text": "der Fahrplan",
+   "rate": "-10%"
+  },
+  {
+   "file": "u1-w5.mp3",
+   "text": "der Bahnsteig",
+   "rate": "-10%"
+  },
+  {
+   "file": "u1-w6.mp3",
+   "text": "der Sitzplatz",
+   "rate": "-10%"
+  },
+  {
+   "file": "u1-w7.mp3",
+   "text": "der Ausgang",
+   "rate": "-10%"
+  },
+  {
+   "file": "u1-w8.mp3",
+   "text": "die Abfahrt",
+   "rate": "-10%"
+  },
+  {
+   "file": "u1-w9.mp3",
+   "text": "der Fahrgast",
+   "rate": "-10%"
+  },
+  {
+   "file": "u1-m1.mp3",
+   "text": "Fahrkartenautomat",
+   "rate": "-20%"
+  },
+  {
+   "file": "u1-m2.mp3",
+   "text": "Sitzplatzreservierung",
+   "rate": "-20%"
+  },
+  {
+   "file": "u1-m3.mp3",
+   "text": "Zugbegleiter",
+   "rate": "-20%"
+  },
+  {
+   "file": "u1-m4.mp3",
+   "text": "Gleiswechsel",
+   "rate": "-20%"
+  },
+  {
+   "file": "u1-m5.mp3",
+   "text": "Nichtraucherbereich",
+   "rate": "-20%"
+  },
+  {
+   "file": "u1-m6.mp3",
+   "text": "Bahnhofshalle",
+   "rate": "-20%"
+  },
+  {
+   "file": "u1-t.mp3",
+   "text": "Abfahrt, Hauptbahnhof. Zehn Uhr zweiundvierzig: ICE nach Hamburg, Gleis sieben. Zehn Uhr fünfundfünfzig: RE nach Aachen. Achtung, Gleiswechsel: heute Gleis drei. Elf Uhr drei: S-Bahn zum Flughafen, circa zehn Minuten Verspätung.",
+   "rate": "-5%"
+  },
+  {
+   "file": "u1-t-slow.mp3",
+   "text": "Abfahrt, Hauptbahnhof. Zehn Uhr zweiundvierzig: ICE nach Hamburg, Gleis sieben. Zehn Uhr fünfundfünfzig: RE nach Aachen. Achtung, Gleiswechsel: heute Gleis drei. Elf Uhr drei: S-Bahn zum Flughafen, circa zehn Minuten Verspätung.",
+   "rate": "-30%"
+  },
+  {
+   "file": "u2-w1.mp3",
+   "text": "das Rathaus",
+   "rate": "-10%"
+  },
+  {
+   "file": "u2-w2.mp3",
+   "text": "der Marktplatz",
+   "rate": "-10%"
+  },
+  {
+   "file": "u2-w3.mp3",
+   "text": "der Stadtplan",
+   "rate": "-10%"
+  },
+  {
+   "file": "u2-w4.mp3",
+   "text": "die Altstadt",
+   "rate": "-10%"
+  },
+  {
+   "file": "u2-w5.mp3",
+   "text": "das Parkhaus",
+   "rate": "-10%"
+  },
+  {
+   "file": "u2-w6.mp3",
+   "text": "die Fußgängerzone",
+   "rate": "-10%"
+  },
+  {
+   "file": "u2-w7.mp3",
+   "text": "die Bushaltestelle",
+   "rate": "-10%"
+  },
+  {
+   "file": "u2-w8.mp3",
+   "text": "die Stadtmitte",
+   "rate": "-10%"
+  },
+  {
+   "file": "u2-w9.mp3",
+   "text": "der Kirchturm",
+   "rate": "-10%"
+  },
+  {
+   "file": "u2-m1.mp3",
+   "text": "Fußgängerampel",
+   "rate": "-20%"
+  },
+  {
+   "file": "u2-m2.mp3",
+   "text": "Straßenbahnhaltestelle",
+   "rate": "-20%"
+  },
+  {
+   "file": "u2-m3.mp3",
+   "text": "Innenstadtbereich",
+   "rate": "-20%"
+  },
+  {
+   "file": "u2-m4.mp3",
+   "text": "Fahrradweg",
+   "rate": "-20%"
+  },
+  {
+   "file": "u2-m5.mp3",
+   "text": "Einbahnstraße",
+   "rate": "-20%"
+  },
+  {
+   "file": "u2-m6.mp3",
+   "text": "Stadtrundfahrt",
+   "rate": "-20%"
+  },
+  {
+   "file": "u2-t.mp3",
+   "text": "Altstadt, dreihundert Meter. Rathaus und Marktplatz. Parkhaus Zentrum: fünfundachtzig freie Plätze. Fußgängerzone: Radfahren verboten. Markttag: Mittwoch und Samstag, sieben bis dreizehn Uhr.",
+   "rate": "-5%"
+  },
+  {
+   "file": "u2-t-slow.mp3",
+   "text": "Altstadt, dreihundert Meter. Rathaus und Marktplatz. Parkhaus Zentrum: fünfundachtzig freie Plätze. Fußgängerzone: Radfahren verboten. Markttag: Mittwoch und Samstag, sieben bis dreizehn Uhr.",
+   "rate": "-30%"
+  },
+  {
+   "file": "u3-w1.mp3",
+   "text": "der Kühlschrank",
+   "rate": "-10%"
+  },
+  {
+   "file": "u3-w2.mp3",
+   "text": "die Spülmaschine",
+   "rate": "-10%"
+  },
+  {
+   "file": "u3-w3.mp3",
+   "text": "der Backofen",
+   "rate": "-10%"
+  },
+  {
+   "file": "u3-w4.mp3",
+   "text": "der Kochtopf",
+   "rate": "-10%"
+  },
+  {
+   "file": "u3-w5.mp3",
+   "text": "der Teelöffel",
+   "rate": "-10%"
+  },
+  {
+   "file": "u3-w6.mp3",
+   "text": "der Mülleimer",
+   "rate": "-10%"
+  },
+  {
+   "file": "u3-w7.mp3",
+   "text": "der Wasserkocher",
+   "rate": "-10%"
+  },
+  {
+   "file": "u3-w8.mp3",
+   "text": "das Schneidebrett",
+   "rate": "-10%"
+  },
+  {
+   "file": "u3-w9.mp3",
+   "text": "das Gefrierfach",
+   "rate": "-10%"
+  },
+  {
+   "file": "u3-m1.mp3",
+   "text": "Geschirrspülmittel",
+   "rate": "-20%"
+  },
+  {
+   "file": "u3-m2.mp3",
+   "text": "Mikrowellengerät",
+   "rate": "-20%"
+  },
+  {
+   "file": "u3-m3.mp3",
+   "text": "Dunstabzugshaube",
+   "rate": "-20%"
+  },
+  {
+   "file": "u3-m4.mp3",
+   "text": "Küchenschublade",
+   "rate": "-20%"
+  },
+  {
+   "file": "u3-m5.mp3",
+   "text": "Brotschneidemaschine",
+   "rate": "-20%"
+  },
+  {
+   "file": "u3-m6.mp3",
+   "text": "Kühlschranktür",
+   "rate": "-20%"
+  },
+  {
+   "file": "u3-t.mp3",
+   "text": "Pfannkuchen für vier Personen. Zutaten: zweihundertfünfzig Gramm Weizenmehl, drei Eier, ein halber Liter Vollmilch, ein Teelöffel Zucker, eine Prise Salz. Alles mit dem Schneebesen verrühren. Den Teig zehn Minuten ruhen lassen. Die Pfannkuchen goldbraun backen.",
+   "rate": "-5%"
+  },
+  {
+   "file": "u3-t-slow.mp3",
+   "text": "Pfannkuchen für vier Personen. Zutaten: zweihundertfünfzig Gramm Weizenmehl, drei Eier, ein halber Liter Vollmilch, ein Teelöffel Zucker, eine Prise Salz. Alles mit dem Schneebesen verrühren. Den Teig zehn Minuten ruhen lassen. Die Pfannkuchen goldbraun backen.",
+   "rate": "-30%"
+  },
+  {
+   "file": "u4-w1.mp3",
+   "text": "der Einkaufswagen",
+   "rate": "-10%"
+  },
+  {
+   "file": "u4-w2.mp3",
+   "text": "das Sonderangebot",
+   "rate": "-10%"
+  },
+  {
+   "file": "u4-w3.mp3",
+   "text": "das Vollkornbrot",
+   "rate": "-10%"
+  },
+  {
+   "file": "u4-w4.mp3",
+   "text": "die Pfandflasche",
+   "rate": "-10%"
+  },
+  {
+   "file": "u4-w5.mp3",
+   "text": "die Tiefkühlkost",
+   "rate": "-10%"
+  },
+  {
+   "file": "u4-w6.mp3",
+   "text": "der Kassenbon",
+   "rate": "-10%"
+  },
+  {
+   "file": "u4-w7.mp3",
+   "text": "das Kühlregal",
+   "rate": "-10%"
+  },
+  {
+   "file": "u4-w8.mp3",
+   "text": "die Öffnungszeiten",
+   "rate": "-10%"
+  },
+  {
+   "file": "u4-w9.mp3",
+   "text": "die Lebensmittel",
+   "rate": "-10%"
+  },
+  {
+   "file": "u4-m1.mp3",
+   "text": "Mindesthaltbarkeitsdatum",
+   "rate": "-20%"
+  },
+  {
+   "file": "u4-m2.mp3",
+   "text": "Selbstbedienungskasse",
+   "rate": "-20%"
+  },
+  {
+   "file": "u4-m3.mp3",
+   "text": "Getränkemarkt",
+   "rate": "-20%"
+  },
+  {
+   "file": "u4-m4.mp3",
+   "text": "Leergutannahme",
+   "rate": "-20%"
+  },
+  {
+   "file": "u4-m5.mp3",
+   "text": "Kassenzettel",
+   "rate": "-20%"
+  },
+  {
+   "file": "u4-m6.mp3",
+   "text": "Einwegflasche",
+   "rate": "-20%"
+  },
+  {
+   "file": "u4-t.mp3",
+   "text": "Vollkornbrot, zwei neunundvierzig. Fettarme Milch, eins fünfzehn. Tiefkühlpizza, zwei neunundneunzig. Pfand, eins fünfzig. Summe: vierzehn Euro siebenundzwanzig. Öffnungszeiten: Montag bis Samstag, sieben bis zweiundzwanzig Uhr. Sonntag geschlossen.",
+   "rate": "-5%"
+  },
+  {
+   "file": "u4-t-slow.mp3",
+   "text": "Vollkornbrot, zwei neunundvierzig. Fettarme Milch, eins fünfzehn. Tiefkühlpizza, zwei neunundneunzig. Pfand, eins fünfzig. Summe: vierzehn Euro siebenundzwanzig. Öffnungszeiten: Montag bis Samstag, sieben bis zweiundzwanzig Uhr. Sonntag geschlossen.",
+   "rate": "-30%"
+  },
+  {
+   "file": "u5-w1.mp3",
+   "text": "das Schlafzimmer",
+   "rate": "-10%"
+  },
+  {
+   "file": "u5-w2.mp3",
+   "text": "das Wohnzimmer",
+   "rate": "-10%"
+  },
+  {
+   "file": "u5-w3.mp3",
+   "text": "das Kinderzimmer",
+   "rate": "-10%"
+  },
+  {
+   "file": "u5-w4.mp3",
+   "text": "das Treppenhaus",
+   "rate": "-10%"
+  },
+  {
+   "file": "u5-w5.mp3",
+   "text": "der Hausmeister",
+   "rate": "-10%"
+  },
+  {
+   "file": "u5-w6.mp3",
+   "text": "der Briefkasten",
+   "rate": "-10%"
+  },
+  {
+   "file": "u5-w7.mp3",
+   "text": "der Mietvertrag",
+   "rate": "-10%"
+  },
+  {
+   "file": "u5-w8.mp3",
+   "text": "die Nebenkosten",
+   "rate": "-10%"
+  },
+  {
+   "file": "u5-w9.mp3",
+   "text": "die Wohngemeinschaft",
+   "rate": "-10%"
+  },
+  {
+   "file": "u5-m1.mp3",
+   "text": "Wohnungsbesichtigung",
+   "rate": "-20%"
+  },
+  {
+   "file": "u5-m2.mp3",
+   "text": "Hausverwaltung",
+   "rate": "-20%"
+  },
+  {
+   "file": "u5-m3.mp3",
+   "text": "Mülltrennung",
+   "rate": "-20%"
+  },
+  {
+   "file": "u5-m4.mp3",
+   "text": "Nachmieter",
+   "rate": "-20%"
+  },
+  {
+   "file": "u5-m5.mp3",
+   "text": "Fußbodenheizung",
+   "rate": "-20%"
+  },
+  {
+   "file": "u5-m6.mp3",
+   "text": "Kaltmiete",
+   "rate": "-20%"
+  },
+  {
+   "file": "u5-t.mp3",
+   "text": "Liebe Mieterinnen und Mieter, am Dienstag, vierzehnten Januar, wird die Heizung gewartet. Von acht bis zwölf Uhr gibt es kein Warmwasser. Bitte stellen Sie keine Fahrräder ins Treppenhaus. Die Mülltonnen stehen im Hinterhof.",
+   "rate": "-5%"
+  },
+  {
+   "file": "u5-t-slow.mp3",
+   "text": "Liebe Mieterinnen und Mieter, am Dienstag, vierzehnten Januar, wird die Heizung gewartet. Von acht bis zwölf Uhr gibt es kein Warmwasser. Bitte stellen Sie keine Fahrräder ins Treppenhaus. Die Mülltonnen stehen im Hinterhof.",
+   "rate": "-30%"
+  },
+  {
+   "file": "u6-w1.mp3",
+   "text": "der Zahnarzt",
+   "rate": "-10%"
+  },
+  {
+   "file": "u6-w2.mp3",
+   "text": "das Krankenhaus",
+   "rate": "-10%"
+  },
+  {
+   "file": "u6-w3.mp3",
+   "text": "der Krankenwagen",
+   "rate": "-10%"
+  },
+  {
+   "file": "u6-w4.mp3",
+   "text": "das Wartezimmer",
+   "rate": "-10%"
+  },
+  {
+   "file": "u6-w5.mp3",
+   "text": "die Kopfschmerzen",
+   "rate": "-10%"
+  },
+  {
+   "file": "u6-w6.mp3",
+   "text": "der Hausarzt",
+   "rate": "-10%"
+  },
+  {
+   "file": "u6-w7.mp3",
+   "text": "die Krankenkasse",
+   "rate": "-10%"
+  },
+  {
+   "file": "u6-w8.mp3",
+   "text": "die Sprechstunde",
+   "rate": "-10%"
+  },
+  {
+   "file": "u6-w9.mp3",
+   "text": "die Notaufnahme",
+   "rate": "-10%"
+  },
+  {
+   "file": "u6-m1.mp3",
+   "text": "Krankenversicherungskarte",
+   "rate": "-20%"
+  },
+  {
+   "file": "u6-m2.mp3",
+   "text": "Arbeitsunfähigkeitsbescheinigung",
+   "rate": "-20%"
+  },
+  {
+   "file": "u6-m3.mp3",
+   "text": "Schmerztablette",
+   "rate": "-20%"
+  },
+  {
+   "file": "u6-m4.mp3",
+   "text": "Zahnfleischbluten",
+   "rate": "-20%"
+  },
+  {
+   "file": "u6-m5.mp3",
+   "text": "Blutdruckmessgerät",
+   "rate": "-20%"
+  },
+  {
+   "file": "u6-m6.mp3",
+   "text": "Notfallnummer",
+   "rate": "-20%"
+  },
+  {
+   "file": "u6-t.mp3",
+   "text": "Praxis Doktor Anna Schulz, Fachärztin für Allgemeinmedizin. Sprechstunden: Montag, Dienstag, Donnerstag von acht bis zwölf und von fünfzehn bis achtzehn Uhr. Termine nur nach Vereinbarung. Bitte bringen Sie Ihre Krankenversicherungskarte mit. Im Notfall: eins eins zwei.",
+   "rate": "-5%"
+  },
+  {
+   "file": "u6-t-slow.mp3",
+   "text": "Praxis Doktor Anna Schulz, Fachärztin für Allgemeinmedizin. Sprechstunden: Montag, Dienstag, Donnerstag von acht bis zwölf und von fünfzehn bis achtzehn Uhr. Termine nur nach Vereinbarung. Bitte bringen Sie Ihre Krankenversicherungskarte mit. Im Notfall: eins eins zwei.",
+   "rate": "-30%"
+  },
+  {
+   "file": "u7-w1.mp3",
+   "text": "der Regenschirm",
+   "rate": "-10%"
+  },
+  {
+   "file": "u7-w2.mp3",
+   "text": "die Wettervorhersage",
+   "rate": "-10%"
+  },
+  {
+   "file": "u7-w3.mp3",
+   "text": "das Glatteis",
+   "rate": "-10%"
+  },
+  {
+   "file": "u7-w4.mp3",
+   "text": "der Sonnenaufgang",
+   "rate": "-10%"
+  },
+  {
+   "file": "u7-w5.mp3",
+   "text": "der Sonnenuntergang",
+   "rate": "-10%"
+  },
+  {
+   "file": "u7-w6.mp3",
+   "text": "das Hagelkorn",
+   "rate": "-10%"
+  },
+  {
+   "file": "u7-w7.mp3",
+   "text": "der Wolkenkratzer",
+   "rate": "-10%"
+  },
+  {
+   "file": "u7-w8.mp3",
+   "text": "der Regenbogen",
+   "rate": "-10%"
+  },
+  {
+   "file": "u7-w9.mp3",
+   "text": "die Schneeflocke",
+   "rate": "-10%"
+  },
+  {
+   "file": "u7-m1.mp3",
+   "text": "Unwetterwarnung",
+   "rate": "-20%"
+  },
+  {
+   "file": "u7-m2.mp3",
+   "text": "Höchsttemperatur",
+   "rate": "-20%"
+  },
+  {
+   "file": "u7-m3.mp3",
+   "text": "Niederschlagswahrscheinlichkeit",
+   "rate": "-20%"
+  },
+  {
+   "file": "u7-m4.mp3",
+   "text": "Sonnenschutzcreme",
+   "rate": "-20%"
+  },
+  {
+   "file": "u7-m5.mp3",
+   "text": "Schneeräumdienst",
+   "rate": "-20%"
+  },
+  {
+   "file": "u7-m6.mp3",
+   "text": "Frühlingsanfang",
+   "rate": "-20%"
+  },
+  {
+   "file": "u7-t.mp3",
+   "text": "Wetter in Berlin. Heute stark bewölkt, Nieselregen, vier Grad. Morgen Schneeschauer am Vormittag, am Nachmittag sonnig. Achtung, Glatteiswarnung: Mittwoch ab zweiundzwanzig Uhr bis Donnerstag neun Uhr.",
+   "rate": "-5%"
+  },
+  {
+   "file": "u7-t-slow.mp3",
+   "text": "Wetter in Berlin. Heute stark bewölkt, Nieselregen, vier Grad. Morgen Schneeschauer am Vormittag, am Nachmittag sonnig. Achtung, Glatteiswarnung: Mittwoch ab zweiundzwanzig Uhr bis Donnerstag neun Uhr.",
+   "rate": "-30%"
+  },
+  {
+   "file": "u8-w1.mp3",
+   "text": "das Faultier",
+   "rate": "-10%"
+  },
+  {
+   "file": "u8-w2.mp3",
+   "text": "das Stinktier",
+   "rate": "-10%"
+  },
+  {
+   "file": "u8-w3.mp3",
+   "text": "die Schildkröte",
+   "rate": "-10%"
+  },
+  {
+   "file": "u8-w4.mp3",
+   "text": "das Nilpferd",
+   "rate": "-10%"
+  },
+  {
+   "file": "u8-w5.mp3",
+   "text": "das Meerschweinchen",
+   "rate": "-10%"
+  },
+  {
+   "file": "u8-w6.mp3",
+   "text": "der Waschbär",
+   "rate": "-10%"
+  },
+  {
+   "file": "u8-w7.mp3",
+   "text": "die Fledermaus",
+   "rate": "-10%"
+  },
+  {
+   "file": "u8-w8.mp3",
+   "text": "der Tintenfisch",
+   "rate": "-10%"
+  },
+  {
+   "file": "u8-w9.mp3",
+   "text": "das Stachelschwein",
+   "rate": "-10%"
+  },
+  {
+   "file": "u8-m1.mp3",
+   "text": "Gürteltier",
+   "rate": "-20%"
+  },
+  {
+   "file": "u8-m2.mp3",
+   "text": "Wellensittich",
+   "rate": "-20%"
+  },
+  {
+   "file": "u8-m3.mp3",
+   "text": "Kugelfisch",
+   "rate": "-20%"
+  },
+  {
+   "file": "u8-m4.mp3",
+   "text": "Rotkehlchen",
+   "rate": "-20%"
+  },
+  {
+   "file": "u8-m5.mp3",
+   "text": "Hirschkäfer",
+   "rate": "-20%"
+  },
+  {
+   "file": "u8-m6.mp3",
+   "text": "Nashornvogel",
+   "rate": "-20%"
+  },
+  {
+   "file": "u8-t.mp3",
+   "text": "Tierpark Wegweiser. Bärenland: Braunbären und Waschbären. Reptilienhaus: Schildkröten und Krokodile, Fütterung täglich um vierzehn Uhr. Nachthaus: Fledermäuse und Faultiere. Streichelzoo: Meerschweinchen und Ziegen. Bitte die Tiere nicht füttern!",
+   "rate": "-5%"
+  },
+  {
+   "file": "u8-t-slow.mp3",
+   "text": "Tierpark Wegweiser. Bärenland: Braunbären und Waschbären. Reptilienhaus: Schildkröten und Krokodile, Fütterung täglich um vierzehn Uhr. Nachthaus: Fledermäuse und Faultiere. Streichelzoo: Meerschweinchen und Ziegen. Bitte die Tiere nicht füttern!",
+   "rate": "-30%"
+  },
+  {
+   "file": "u9-w1.mp3",
+   "text": "der Handschuh",
+   "rate": "-10%"
+  },
+  {
+   "file": "u9-w2.mp3",
+   "text": "der Schlafanzug",
+   "rate": "-10%"
+  },
+  {
+   "file": "u9-w3.mp3",
+   "text": "der Turnschuh",
+   "rate": "-10%"
+  },
+  {
+   "file": "u9-w4.mp3",
+   "text": "der Badeanzug",
+   "rate": "-10%"
+  },
+  {
+   "file": "u9-w5.mp3",
+   "text": "das Halstuch",
+   "rate": "-10%"
+  },
+  {
+   "file": "u9-w6.mp3",
+   "text": "das Unterhemd",
+   "rate": "-10%"
+  },
+  {
+   "file": "u9-w7.mp3",
+   "text": "der Reißverschluss",
+   "rate": "-10%"
+  },
+  {
+   "file": "u9-w8.mp3",
+   "text": "die Hausschuhe",
+   "rate": "-10%"
+  },
+  {
+   "file": "u9-w9.mp3",
+   "text": "die Strumpfhose",
+   "rate": "-10%"
+  },
+  {
+   "file": "u9-m1.mp3",
+   "text": "Kapuzenpullover",
+   "rate": "-20%"
+  },
+  {
+   "file": "u9-m2.mp3",
+   "text": "Sicherheitsnadel",
+   "rate": "-20%"
+  },
+  {
+   "file": "u9-m3.mp3",
+   "text": "Umkleidekabine",
+   "rate": "-20%"
+  },
+  {
+   "file": "u9-m4.mp3",
+   "text": "Trainingshose",
+   "rate": "-20%"
+  },
+  {
+   "file": "u9-m5.mp3",
+   "text": "Lederhandschuhe",
+   "rate": "-20%"
+  },
+  {
+   "file": "u9-m6.mp3",
+   "text": "Schnürsenkel",
+   "rate": "-20%"
+  },
+  {
+   "file": "u9-t.mp3",
+   "text": "Damen-Regenjacke Nordwind, neunundfünfzig Euro fünfundneunzig. Wasserdicht und winddicht, abnehmbare Kapuze, zwei Seitentaschen mit Reißverschluss. Maschinenwäsche bei dreißig Grad, nicht in den Trockner. Kostenloser Rückversand.",
+   "rate": "-5%"
+  },
+  {
+   "file": "u9-t-slow.mp3",
+   "text": "Damen-Regenjacke Nordwind, neunundfünfzig Euro fünfundneunzig. Wasserdicht und winddicht, abnehmbare Kapuze, zwei Seitentaschen mit Reißverschluss. Maschinenwäsche bei dreißig Grad, nicht in den Trockner. Kostenloser Rückversand.",
+   "rate": "-30%"
+  },
+  {
+   "file": "u10-w1.mp3",
+   "text": "der Feierabend",
+   "rate": "-10%"
+  },
+  {
+   "file": "u10-w2.mp3",
+   "text": "der Kugelschreiber",
+   "rate": "-10%"
+  },
+  {
+   "file": "u10-w3.mp3",
+   "text": "der Lebenslauf",
+   "rate": "-10%"
+  },
+  {
+   "file": "u10-w4.mp3",
+   "text": "die Mittagspause",
+   "rate": "-10%"
+  },
+  {
+   "file": "u10-w5.mp3",
+   "text": "der Arbeitsplatz",
+   "rate": "-10%"
+  },
+  {
+   "file": "u10-w6.mp3",
+   "text": "der Urlaubstag",
+   "rate": "-10%"
+  },
+  {
+   "file": "u10-w7.mp3",
+   "text": "das Stellenangebot",
+   "rate": "-10%"
+  },
+  {
+   "file": "u10-w8.mp3",
+   "text": "das Arbeitszeugnis",
+   "rate": "-10%"
+  },
+  {
+   "file": "u10-w9.mp3",
+   "text": "der Schreibtisch",
+   "rate": "-10%"
+  },
+  {
+   "file": "u10-m1.mp3",
+   "text": "Vorstellungsgespräch",
+   "rate": "-20%"
+  },
+  {
+   "file": "u10-m2.mp3",
+   "text": "Überstundenausgleich",
+   "rate": "-20%"
+  },
+  {
+   "file": "u10-m3.mp3",
+   "text": "Kündigungsfrist",
+   "rate": "-20%"
+  },
+  {
+   "file": "u10-m4.mp3",
+   "text": "Betriebsrat",
+   "rate": "-20%"
+  },
+  {
+   "file": "u10-m5.mp3",
+   "text": "Weihnachtsgeld",
+   "rate": "-20%"
+  },
+  {
+   "file": "u10-m6.mp3",
+   "text": "Gleitzeit",
+   "rate": "-20%"
+  },
+  {
+   "file": "u10-t.mp3",
+   "text": "Wir suchen ab sofort einen Bürokaufmann oder eine Bürokauffrau in Teilzeit. Ihre Aufgaben: Terminplanung, Kundenkontakt und Rechnungsprüfung. Wir bieten Gleitzeit, dreißig Urlaubstage und Homeoffice an zwei Tagen pro Woche. Bewerbung mit Lebenslauf bis einunddreißigsten März.",
+   "rate": "-5%"
+  },
+  {
+   "file": "u10-t-slow.mp3",
+   "text": "Wir suchen ab sofort einen Bürokaufmann oder eine Bürokauffrau in Teilzeit. Ihre Aufgaben: Terminplanung, Kundenkontakt und Rechnungsprüfung. Wir bieten Gleitzeit, dreißig Urlaubstage und Homeoffice an zwei Tagen pro Woche. Bewerbung mit Lebenslauf bis einunddreißigsten März.",
+   "rate": "-30%"
+  },
+  {
+   "file": "u11-w1.mp3",
+   "text": "der Staubsauger",
+   "rate": "-10%"
+  },
+  {
+   "file": "u11-w2.mp3",
+   "text": "die Glühbirne",
+   "rate": "-10%"
+  },
+  {
+   "file": "u11-w3.mp3",
+   "text": "der Fernseher",
+   "rate": "-10%"
+  },
+  {
+   "file": "u11-w4.mp3",
+   "text": "die Fernbedienung",
+   "rate": "-10%"
+  },
+  {
+   "file": "u11-w5.mp3",
+   "text": "das Ladekabel",
+   "rate": "-10%"
+  },
+  {
+   "file": "u11-w6.mp3",
+   "text": "die Steckdose",
+   "rate": "-10%"
+  },
+  {
+   "file": "u11-w7.mp3",
+   "text": "der Taschenrechner",
+   "rate": "-10%"
+  },
+  {
+   "file": "u11-w8.mp3",
+   "text": "der Bildschirm",
+   "rate": "-10%"
+  },
+  {
+   "file": "u11-w9.mp3",
+   "text": "der Kopfhörer",
+   "rate": "-10%"
+  },
+  {
+   "file": "u11-m1.mp3",
+   "text": "Bedienungsanleitung",
+   "rate": "-20%"
+  },
+  {
+   "file": "u11-m2.mp3",
+   "text": "Mehrfachsteckdose",
+   "rate": "-20%"
+  },
+  {
+   "file": "u11-m3.mp3",
+   "text": "Datenschutzerklärung",
+   "rate": "-20%"
+  },
+  {
+   "file": "u11-m4.mp3",
+   "text": "Bildschirmschoner",
+   "rate": "-20%"
+  },
+  {
+   "file": "u11-m5.mp3",
+   "text": "Akkulaufzeit",
+   "rate": "-20%"
+  },
+  {
+   "file": "u11-m6.mp3",
+   "text": "Rauchmelder",
+   "rate": "-20%"
+  },
+  {
+   "file": "u11-t.mp3",
+   "text": "Saugroboter Blitzblank dreitausend, Kurzanleitung. Die Ladestation an eine Steckdose anschließen. Den Akku vor der ersten Nutzung fünf Stunden laden. Mit der Fernbedienung oder per App starten. Den Staubbehälter nach jeder Reinigung leeren.",
+   "rate": "-5%"
+  },
+  {
+   "file": "u11-t-slow.mp3",
+   "text": "Saugroboter Blitzblank dreitausend, Kurzanleitung. Die Ladestation an eine Steckdose anschließen. Den Akku vor der ersten Nutzung fünf Stunden laden. Mit der Fernbedienung oder per App starten. Den Staubbehälter nach jeder Reinigung leeren.",
+   "rate": "-30%"
+  },
+  {
+   "file": "u12-w1.mp3",
+   "text": "der Personalausweis",
+   "rate": "-10%"
+  },
+  {
+   "file": "u12-w2.mp3",
+   "text": "der Reisepass",
+   "rate": "-10%"
+  },
+  {
+   "file": "u12-w3.mp3",
+   "text": "der Führerschein",
+   "rate": "-10%"
+  },
+  {
+   "file": "u12-w4.mp3",
+   "text": "die Geburtsurkunde",
+   "rate": "-10%"
+  },
+  {
+   "file": "u12-w5.mp3",
+   "text": "der Wohnsitz",
+   "rate": "-10%"
+  },
+  {
+   "file": "u12-w6.mp3",
+   "text": "das Bürgeramt",
+   "rate": "-10%"
+  },
+  {
+   "file": "u12-w7.mp3",
+   "text": "die Unterschrift",
+   "rate": "-10%"
+  },
+  {
+   "file": "u12-w8.mp3",
+   "text": "die Steuernummer",
+   "rate": "-10%"
+  },
+  {
+   "file": "u12-w9.mp3",
+   "text": "der Kontoauszug",
+   "rate": "-10%"
+  },
+  {
+   "file": "u12-m1.mp3",
+   "text": "Aufenthaltstitel",
+   "rate": "-20%"
+  },
+  {
+   "file": "u12-m2.mp3",
+   "text": "Terminvereinbarung",
+   "rate": "-20%"
+  },
+  {
+   "file": "u12-m3.mp3",
+   "text": "Lohnsteuerbescheinigung",
+   "rate": "-20%"
+  },
+  {
+   "file": "u12-m4.mp3",
+   "text": "Rundfunkbeitrag",
+   "rate": "-20%"
+  },
+  {
+   "file": "u12-m5.mp3",
+   "text": "Staatsangehörigkeit",
+   "rate": "-20%"
+  },
+  {
+   "file": "u12-m6.mp3",
+   "text": "Wohnungsgeberbestätigung",
+   "rate": "-20%"
+  },
+  {
+   "file": "u12-t.mp3",
+   "text": "Terminbestätigung, Bürgeramt Mitte. Ihr Termin: Donnerstag, sechster Februar, zehn Uhr vierzig. Anliegen: Anmeldung einer Wohnung. Bitte mitbringen: Personalausweis oder Reisepass, das ausgefüllte Anmeldeformular und die Wohnungsgeberbestätigung.",
+   "rate": "-5%"
+  },
+  {
+   "file": "u12-t-slow.mp3",
+   "text": "Terminbestätigung, Bürgeramt Mitte. Ihr Termin: Donnerstag, sechster Februar, zehn Uhr vierzig. Anliegen: Anmeldung einer Wohnung. Bitte mitbringen: Personalausweis oder Reisepass, das ausgefüllte Anmeldeformular und die Wohnungsgeberbestätigung.",
+   "rate": "-30%"
+  },
+  {
+   "file": "story.mp3",
+   "text": "Hallo Sam, meine erste Woche in Hamburg war super! Am Montag bin ich am Hauptbahnhof angekommen. Mein Zimmer in der Wohngemeinschaft ist klein, aber das Wohnzimmer hat einen Balkon mit Hafenblick. Am Dienstag war ich im Bürgeramt. Zwei Stunden Wartezeit! Am Mittwoch hat es den ganzen Tag geregnet. Mein Regenschirm ist kaputt, also habe ich eine Regenjacke gekauft. Am Freitag hatte ich mein Vorstellungsgespräch. Ich habe die Stelle! Am Wochenende mache ich eine Hafenrundfahrt. Liebe Grüße, Lena.",
+   "rate": "-5%"
+  },
+  {
+   "file": "story-slow.mp3",
+   "text": "Hallo Sam, meine erste Woche in Hamburg war super! Am Montag bin ich am Hauptbahnhof angekommen. Mein Zimmer in der Wohngemeinschaft ist klein, aber das Wohnzimmer hat einen Balkon mit Hafenblick. Am Dienstag war ich im Bürgeramt. Zwei Stunden Wartezeit! Am Mittwoch hat es den ganzen Tag geregnet. Mein Regenschirm ist kaputt, also habe ich eine Regenjacke gekauft. Am Freitag hatte ich mein Vorstellungsgespräch. Ich habe die Stelle! Am Wochenende mache ich eine Hafenrundfahrt. Liebe Grüße, Lena.",
+   "rate": "-30%"
+  }
+ ],
+ "qr": [
+  {
+   "file": "u1.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/german/word-blocks/1.html"
+  },
+  {
+   "file": "u2.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/german/word-blocks/2.html"
+  },
+  {
+   "file": "u3.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/german/word-blocks/3.html"
+  },
+  {
+   "file": "u4.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/german/word-blocks/4.html"
+  },
+  {
+   "file": "u5.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/german/word-blocks/5.html"
+  },
+  {
+   "file": "u6.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/german/word-blocks/6.html"
+  },
+  {
+   "file": "u7.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/german/word-blocks/7.html"
+  },
+  {
+   "file": "u8.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/german/word-blocks/8.html"
+  },
+  {
+   "file": "u9.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/german/word-blocks/9.html"
+  },
+  {
+   "file": "u10.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/german/word-blocks/10.html"
+  },
+  {
+   "file": "u11.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/german/word-blocks/11.html"
+  },
+  {
+   "file": "u12.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/german/word-blocks/12.html"
+  },
+  {
+   "file": "hub.png",
+   "url": "https://tararaidolls.github.io/one-verb-a-day/german/word-blocks/index.html"
+  }
+ ]
+}
